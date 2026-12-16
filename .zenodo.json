@@ -1,0 +1,28 @@
+{
+  "title": "Dubai climate at home: balcony evenings, hot nights, humidity, cooling degree days and sea temperature since 1940",
+  "upload_type": "dataset",
+  "description": "<p>Dubai's climate as it is felt at home, from the ERA5 reanalysis of the Copernicus Climate Change Service: daily, monthly and yearly tables since January 1940 for four grid points (coast, west coast, suburbs, inland) of evening hours without heat stress on the Universal Thermal Climate Index, nights not below 20, 25, 28 and 30 °C, humidity and wet-bulb hours, cooling degree days, rain and sea surface temperature. Trends per decade with 95 % intervals; checks against ERA5-Land and the Dubai International airport station.</p><p>Made by Taza (https://taza.ae). Contains modified Copernicus Climate Change Service information 2026. Neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains. Data, pictures and text CC BY 4.0, code MIT.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Dubai",
+    "UAE",
+    "climate",
+    "thermal comfort",
+    "UTCI",
+    "tropical nights",
+    "cooling degree days",
+    "humidity",
+    "sea surface temperature",
+    "ERA5"
+  ],
+  "related_identifiers": [
+    {"identifier": "10.24381/cds.adbb2d47", "relation": "isDerivedFrom", "scheme": "doi"}
+  ]
+}

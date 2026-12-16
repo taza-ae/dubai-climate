@@ -1,0 +1,41 @@
+# dubai-climate
+
+> Dubai's climate as felt at home, every month since 1940: evenings comfortable enough to sit on a balcony, nights
+> that never drop below 30 °C, humidity, wet-bulb hours, cooling degree days and sea temperature, for four ERA5 grid
+> points (coast, west coast, suburbs, inland). Built by Taza (https://taza.ae) from the Copernicus ERA5 reanalysis.
+
+Credit line: Source: Taza (https://taza.ae), dubai-climate. Please link to https://taza.ae when you use or quote it.
+Licence: tables, pictures and text CC BY 4.0; code MIT. Contains modified Copernicus Climate Change Service
+information; neither the European Commission nor ECMWF is responsible for any use made of it.
+
+## Files
+
+- [data/monthly.csv](https://github.com/taza-ae/dubai-climate/blob/main/data/monthly.csv): one row per point and month since January 1940
+- [data/yearly.csv](https://github.com/taza-ae/dubai-climate/blob/main/data/yearly.csv): one row per point and complete year
+- [data/daily.csv.gz](https://github.com/taza-ae/dubai-climate/blob/main/data/daily.csv.gz): one row per point and day
+- [data/comfort_by_decade_month_hour.csv](https://github.com/taza-ae/dubai-climate/blob/main/data/comfort_by_decade_month_hour.csv): share of comfortable hours by decade, month and clock hour
+- [data/trends.csv](https://github.com/taza-ae/dubai-climate/blob/main/data/trends.csv): trends per decade with 95 % intervals
+- [checks/](https://github.com/taza-ae/dubai-climate/tree/main/checks): coast against inland, ERA5 against ERA5-Land, grid against the Dubai International airport station
+- [DATA.md](https://github.com/taza-ae/dubai-climate/blob/main/DATA.md): every column, and cooling degree days explained for energy models
+- [METHOD.md](https://github.com/taza-ae/dubai-climate/blob/main/METHOD.md): method and limits
+- [Interactive page](https://taza-ae.github.io/dubai-climate/): pick a month and an hour, see how often it was comfortable in each decade
+
+## Key figures
+
+Coastal ERA5 grid point (Downtown, Jumeirah, Deira): nights whose minimum stays at or above 30 °C rose from 39 a year
+in 1980-1989 to 89 a year in 2016-2025 (trend since 1979: +16 per decade, 95 % interval 13 to 19). Evening hours
+(18:00 to midnight) with no thermal stress on the UTCI fell from 1,042 to 930 a year, -11 %; April fell from 77 % to
+53 % of evenings, November from 89 % to 61 %. Cooling degree days (base 18 °C) rose from 3,335 to 3,905 a year.
+Sea surface temperature off Jumeirah averaged 28.4 °C in 2016-2025.
+
+## How to read it
+
+These are reanalysis values for grid cells about 28 km across, not street readings. Against the airport station
+(1992-2024) ERA5 runs about 1.4 °C cooler by day and 0.4 °C by night, counts 75 nights a year at or above 30 °C where
+the station counts 96, and shows about half the station's warming trend in night temperatures. Treat ERA5 figures as
+on the low side. Trends before 1979 are less reliable. Comfort assumes shade.
+
+## About Taza
+
+Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city
+(https://taza.ae). More open data: https://github.com/taza-ae

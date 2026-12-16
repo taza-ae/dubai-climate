@@ -1,0 +1,121 @@
+station_source,model,month,days,tmax_bias_c,tmin_bias_c,tmax_mae_c,tmin_mae_c,tmax_corr,tmin_corr
+GHCN-Daily max/min,ERA5 coast 25.25N 55.25E,1,698,-1.051,1.244,1.081,1.615,0.958,0.758
+GHCN-Daily max/min,ERA5 coast 25.25N 55.25E,2,636,-1.547,0.827,1.586,1.43,0.967,0.836
+GHCN-Daily max/min,ERA5 coast 25.25N 55.25E,3,662,-1.96,0.462,2.018,1.366,0.964,0.855
+GHCN-Daily max/min,ERA5 coast 25.25N 55.25E,4,684,-2.47,0.444,2.51,1.471,0.955,0.845
+GHCN-Daily max/min,ERA5 coast 25.25N 55.25E,5,721,-2.725,0.505,2.754,1.531,0.915,0.761
+GHCN-Daily max/min,ERA5 coast 25.25N 55.25E,6,726,-2.459,0.495,2.486,1.289,0.883,0.792
+GHCN-Daily max/min,ERA5 coast 25.25N 55.25E,7,740,-2.447,0.164,2.484,1.078,0.882,0.81
+GHCN-Daily max/min,ERA5 coast 25.25N 55.25E,8,765,-2.261,-0.01,2.294,1.009,0.886,0.755
+GHCN-Daily max/min,ERA5 coast 25.25N 55.25E,9,751,-1.792,0.303,1.872,1.082,0.86,0.818
+GHCN-Daily max/min,ERA5 coast 25.25N 55.25E,10,772,-1.367,0.578,1.423,1.243,0.907,0.815
+GHCN-Daily max/min,ERA5 coast 25.25N 55.25E,11,670,-1.171,0.951,1.192,1.44,0.955,0.807
+GHCN-Daily max/min,ERA5 coast 25.25N 55.25E,12,677,-1.056,1.144,1.094,1.508,0.962,0.812
+GHCN-Daily max/min,ERA5-Land 25.30N 55.40E,1,698,-0.766,-0.525,0.902,1.64,0.941,0.638
+GHCN-Daily max/min,ERA5-Land 25.30N 55.40E,2,636,-0.902,-0.889,1.113,1.741,0.951,0.75
+GHCN-Daily max/min,ERA5-Land 25.30N 55.40E,3,662,-0.802,-1.157,1.265,1.815,0.946,0.774
+GHCN-Daily max/min,ERA5-Land 25.30N 55.40E,4,684,-0.836,-1.301,1.374,1.96,0.933,0.749
+GHCN-Daily max/min,ERA5-Land 25.30N 55.40E,5,721,-0.634,-1.342,1.348,2.024,0.889,0.632
+GHCN-Daily max/min,ERA5-Land 25.30N 55.40E,6,726,-0.371,-1.389,1.247,1.864,0.853,0.64
+GHCN-Daily max/min,ERA5-Land 25.30N 55.40E,7,740,-0.554,-1.61,1.354,1.974,0.842,0.691
+GHCN-Daily max/min,ERA5-Land 25.30N 55.40E,8,765,-0.591,-1.769,1.189,1.987,0.844,0.547
+GHCN-Daily max/min,ERA5-Land 25.30N 55.40E,9,751,-0.431,-1.556,1.087,1.865,0.825,0.662
+GHCN-Daily max/min,ERA5-Land 25.30N 55.40E,10,772,-0.465,-1.244,0.878,1.767,0.881,0.697
+GHCN-Daily max/min,ERA5-Land 25.30N 55.40E,11,670,-0.759,-0.877,0.866,1.634,0.947,0.709
+GHCN-Daily max/min,ERA5-Land 25.30N 55.40E,12,677,-0.869,-0.649,0.967,1.665,0.945,0.691
+GHCN-Daily max/min,ERA5 coast_west 25.00N 55.00E,1,698,-1.763,1.751,1.775,1.946,0.945,0.745
+GHCN-Daily max/min,ERA5 coast_west 25.00N 55.00E,2,636,-2.336,1.181,2.352,1.661,0.961,0.823
+GHCN-Daily max/min,ERA5 coast_west 25.00N 55.00E,3,662,-2.749,0.809,2.771,1.494,0.956,0.857
+GHCN-Daily max/min,ERA5 coast_west 25.00N 55.00E,4,684,-3.355,0.747,3.364,1.58,0.954,0.847
+GHCN-Daily max/min,ERA5 coast_west 25.00N 55.00E,5,721,-3.647,0.786,3.652,1.629,0.908,0.762
+GHCN-Daily max/min,ERA5 coast_west 25.00N 55.00E,6,726,-3.516,0.683,3.518,1.412,0.868,0.784
+GHCN-Daily max/min,ERA5 coast_west 25.00N 55.00E,7,740,-3.421,0.231,3.425,1.164,0.854,0.784
+GHCN-Daily max/min,ERA5 coast_west 25.00N 55.00E,8,765,-3.053,0.227,3.057,1.046,0.851,0.751
+GHCN-Daily max/min,ERA5 coast_west 25.00N 55.00E,9,751,-2.573,0.633,2.589,1.217,0.848,0.796
+GHCN-Daily max/min,ERA5 coast_west 25.00N 55.00E,10,772,-2.13,1.056,2.139,1.456,0.899,0.798
+GHCN-Daily max/min,ERA5 coast_west 25.00N 55.00E,11,670,-1.863,1.56,1.867,1.806,0.951,0.795
+GHCN-Daily max/min,ERA5 coast_west 25.00N 55.00E,12,677,-1.695,1.756,1.724,1.912,0.95,0.809
+GHCN-Daily max/min,ERA5 suburbs 25.00N 55.25E,1,698,-0.199,-0.872,0.539,1.403,0.959,0.806
+GHCN-Daily max/min,ERA5 suburbs 25.00N 55.25E,2,636,-0.115,-0.927,0.7,1.397,0.964,0.87
+GHCN-Daily max/min,ERA5 suburbs 25.00N 55.25E,3,662,0.187,-1.019,0.885,1.446,0.96,0.881
+GHCN-Daily max/min,ERA5 suburbs 25.00N 55.25E,4,684,0.373,-0.81,0.961,1.341,0.955,0.889
+GHCN-Daily max/min,ERA5 suburbs 25.00N 55.25E,5,721,0.708,-0.68,1.152,1.33,0.914,0.832
+GHCN-Daily max/min,ERA5 suburbs 25.00N 55.25E,6,726,0.639,-0.65,1.189,1.149,0.875,0.846
+GHCN-Daily max/min,ERA5 suburbs 25.00N 55.25E,7,740,0.43,-0.481,1.08,1.013,0.88,0.836
+GHCN-Daily max/min,ERA5 suburbs 25.00N 55.25E,8,765,0.262,-0.532,0.879,1.026,0.892,0.784
+GHCN-Daily max/min,ERA5 suburbs 25.00N 55.25E,9,751,0.377,-0.911,0.936,1.248,0.859,0.839
+GHCN-Daily max/min,ERA5 suburbs 25.00N 55.25E,10,772,0.203,-1.308,0.719,1.566,0.9,0.853
+GHCN-Daily max/min,ERA5 suburbs 25.00N 55.25E,11,670,-0.119,-1.222,0.534,1.539,0.958,0.849
+GHCN-Daily max/min,ERA5 suburbs 25.00N 55.25E,12,677,-0.295,-1.074,0.564,1.518,0.961,0.834
+GHCN-Daily max/min,ERA5 inland 25.00N 55.50E,1,698,-0.097,-1.597,0.595,1.755,0.948,0.847
+GHCN-Daily max/min,ERA5 inland 25.00N 55.50E,2,636,0.094,-1.459,0.806,1.655,0.953,0.899
+GHCN-Daily max/min,ERA5 inland 25.00N 55.50E,3,662,0.496,-1.47,1.105,1.692,0.946,0.903
+GHCN-Daily max/min,ERA5 inland 25.00N 55.50E,4,684,0.791,-1.026,1.358,1.326,0.928,0.919
+GHCN-Daily max/min,ERA5 inland 25.00N 55.50E,5,721,1.383,-0.855,1.719,1.241,0.87,0.88
+GHCN-Daily max/min,ERA5 inland 25.00N 55.50E,6,726,1.532,-0.813,1.801,1.139,0.828,0.877
+GHCN-Daily max/min,ERA5 inland 25.00N 55.50E,7,740,1.044,-0.617,1.557,1.071,0.799,0.835
+GHCN-Daily max/min,ERA5 inland 25.00N 55.50E,8,765,0.578,-0.788,1.177,1.132,0.803,0.783
+GHCN-Daily max/min,ERA5 inland 25.00N 55.50E,9,751,0.713,-1.234,1.199,1.504,0.792,0.828
+GHCN-Daily max/min,ERA5 inland 25.00N 55.50E,10,772,0.416,-1.846,0.919,1.992,0.853,0.844
+GHCN-Daily max/min,ERA5 inland 25.00N 55.50E,11,670,-0.044,-1.867,0.573,1.989,0.951,0.859
+GHCN-Daily max/min,ERA5 inland 25.00N 55.50E,12,677,-0.258,-1.74,0.611,1.91,0.952,0.847
+"Global Hourly, hourly max/min",ERA5 coast 25.25N 55.25E,1,1088,-0.655,0.637,0.768,1.288,0.961,0.8
+"Global Hourly, hourly max/min",ERA5 coast 25.25N 55.25E,2,999,-1.0,0.204,1.124,1.203,0.967,0.85
+"Global Hourly, hourly max/min",ERA5 coast 25.25N 55.25E,3,1067,-1.385,-0.119,1.522,1.248,0.965,0.879
+"Global Hourly, hourly max/min",ERA5 coast 25.25N 55.25E,4,1081,-1.889,-0.213,1.97,1.425,0.957,0.853
+"Global Hourly, hourly max/min",ERA5 coast 25.25N 55.25E,5,1106,-2.114,-0.111,2.179,1.479,0.918,0.772
+"Global Hourly, hourly max/min",ERA5 coast 25.25N 55.25E,6,1062,-1.772,-0.2,1.882,1.248,0.869,0.806
+"Global Hourly, hourly max/min",ERA5 coast 25.25N 55.25E,7,1099,-1.712,-0.574,1.826,1.192,0.89,0.836
+"Global Hourly, hourly max/min",ERA5 coast 25.25N 55.25E,8,1131,-1.558,-0.609,1.669,1.076,0.875,0.781
+"Global Hourly, hourly max/min",ERA5 coast 25.25N 55.25E,9,1075,-1.096,-0.34,1.312,1.062,0.848,0.819
+"Global Hourly, hourly max/min",ERA5 coast 25.25N 55.25E,10,1107,-0.777,-0.039,0.965,1.086,0.892,0.836
+"Global Hourly, hourly max/min",ERA5 coast 25.25N 55.25E,11,1046,-0.636,0.41,0.75,1.267,0.956,0.81
+"Global Hourly, hourly max/min",ERA5 coast 25.25N 55.25E,12,1081,-0.622,0.642,0.73,1.285,0.955,0.808
+"Global Hourly, hourly max/min",ERA5-Land 25.30N 55.40E,1,1087,-0.397,-1.171,0.696,1.771,0.944,0.71
+"Global Hourly, hourly max/min",ERA5-Land 25.30N 55.40E,2,999,-0.347,-1.542,0.882,2.002,0.951,0.78
+"Global Hourly, hourly max/min",ERA5-Land 25.30N 55.40E,3,1067,-0.237,-1.781,1.104,2.116,0.946,0.804
+"Global Hourly, hourly max/min",ERA5-Land 25.30N 55.40E,4,1081,-0.181,-2.018,1.175,2.403,0.936,0.758
+"Global Hourly, hourly max/min",ERA5-Land 25.30N 55.40E,5,1106,0.014,-2.052,1.199,2.451,0.895,0.622
+"Global Hourly, hourly max/min",ERA5-Land 25.30N 55.40E,6,1062,0.3,-2.234,1.273,2.444,0.821,0.65
+"Global Hourly, hourly max/min",ERA5-Land 25.30N 55.40E,7,1099,0.166,-2.478,1.227,2.582,0.833,0.692
+"Global Hourly, hourly max/min",ERA5-Land 25.30N 55.40E,8,1131,0.109,-2.457,1.096,2.524,0.814,0.554
+"Global Hourly, hourly max/min",ERA5-Land 25.30N 55.40E,9,1075,0.297,-2.269,1.002,2.401,0.81,0.658
+"Global Hourly, hourly max/min",ERA5-Land 25.30N 55.40E,10,1107,0.151,-1.904,0.794,2.157,0.874,0.722
+"Global Hourly, hourly max/min",ERA5-Land 25.30N 55.40E,11,1046,-0.231,-1.491,0.626,1.946,0.943,0.715
+"Global Hourly, hourly max/min",ERA5-Land 25.30N 55.40E,12,1072,-0.425,-1.221,0.683,1.812,0.939,0.707
+"Global Hourly, hourly max/min",ERA5 coast_west 25.00N 55.00E,1,1088,-1.343,1.06,1.381,1.51,0.948,0.781
+"Global Hourly, hourly max/min",ERA5 coast_west 25.00N 55.00E,2,999,-1.793,0.465,1.832,1.336,0.959,0.839
+"Global Hourly, hourly max/min",ERA5 coast_west 25.00N 55.00E,3,1067,-2.166,0.145,2.218,1.285,0.957,0.88
+"Global Hourly, hourly max/min",ERA5 coast_west 25.00N 55.00E,4,1081,-2.755,0.056,2.771,1.455,0.954,0.858
+"Global Hourly, hourly max/min",ERA5 coast_west 25.00N 55.00E,5,1106,-3.035,0.129,3.053,1.473,0.91,0.783
+"Global Hourly, hourly max/min",ERA5 coast_west 25.00N 55.00E,6,1062,-2.811,-0.029,2.825,1.3,0.857,0.799
+"Global Hourly, hourly max/min",ERA5 coast_west 25.00N 55.00E,7,1099,-2.659,-0.518,2.678,1.231,0.869,0.815
+"Global Hourly, hourly max/min",ERA5 coast_west 25.00N 55.00E,8,1131,-2.322,-0.387,2.346,1.02,0.855,0.778
+"Global Hourly, hourly max/min",ERA5 coast_west 25.00N 55.00E,9,1075,-1.872,-0.013,1.928,1.05,0.835,0.813
+"Global Hourly, hourly max/min",ERA5 coast_west 25.00N 55.00E,10,1107,-1.547,0.421,1.58,1.141,0.89,0.826
+"Global Hourly, hourly max/min",ERA5 coast_west 25.00N 55.00E,11,1046,-1.302,0.937,1.318,1.414,0.951,0.808
+"Global Hourly, hourly max/min",ERA5 coast_west 25.00N 55.00E,12,1081,-1.256,1.184,1.306,1.515,0.944,0.804
+"Global Hourly, hourly max/min",ERA5 suburbs 25.00N 55.25E,1,1088,0.166,-1.285,0.544,1.569,0.959,0.841
+"Global Hourly, hourly max/min",ERA5 suburbs 25.00N 55.25E,2,999,0.376,-1.36,0.758,1.606,0.963,0.88
+"Global Hourly, hourly max/min",ERA5 suburbs 25.00N 55.25E,3,1067,0.661,-1.407,1.027,1.64,0.959,0.897
+"Global Hourly, hourly max/min",ERA5 suburbs 25.00N 55.25E,4,1081,0.874,-1.274,1.179,1.576,0.956,0.893
+"Global Hourly, hourly max/min",ERA5 suburbs 25.00N 55.25E,5,1106,1.188,-1.157,1.397,1.532,0.92,0.846
+"Global Hourly, hourly max/min",ERA5 suburbs 25.00N 55.25E,6,1062,1.346,-1.184,1.534,1.429,0.872,0.861
+"Global Hourly, hourly max/min",ERA5 suburbs 25.00N 55.25E,7,1099,1.165,-1.065,1.379,1.279,0.884,0.87
+"Global Hourly, hourly max/min",ERA5 suburbs 25.00N 55.25E,8,1131,1.011,-1.049,1.219,1.265,0.876,0.797
+"Global Hourly, hourly max/min",ERA5 suburbs 25.00N 55.25E,9,1075,1.053,-1.418,1.219,1.563,0.844,0.846
+"Global Hourly, hourly max/min",ERA5 suburbs 25.00N 55.25E,10,1107,0.801,-1.795,0.998,1.899,0.887,0.87
+"Global Hourly, hourly max/min",ERA5 suburbs 25.00N 55.25E,11,1046,0.361,-1.584,0.613,1.8,0.955,0.845
+"Global Hourly, hourly max/min",ERA5 suburbs 25.00N 55.25E,12,1081,0.125,-1.412,0.546,1.661,0.95,0.838
+"Global Hourly, hourly max/min",ERA5 inland 25.00N 55.50E,1,1088,0.269,-2.005,0.645,2.071,0.948,0.871
+"Global Hourly, hourly max/min",ERA5 inland 25.00N 55.50E,2,999,0.631,-1.892,0.971,1.984,0.952,0.907
+"Global Hourly, hourly max/min",ERA5 inland 25.00N 55.50E,3,1067,1.017,-1.854,1.342,1.965,0.946,0.92
+"Global Hourly, hourly max/min",ERA5 inland 25.00N 55.50E,4,1081,1.355,-1.522,1.646,1.673,0.934,0.921
+"Global Hourly, hourly max/min",ERA5 inland 25.00N 55.50E,5,1106,1.934,-1.353,2.072,1.518,0.881,0.895
+"Global Hourly, hourly max/min",ERA5 inland 25.00N 55.50E,6,1062,2.215,-1.347,2.318,1.486,0.818,0.888
+"Global Hourly, hourly max/min",ERA5 inland 25.00N 55.50E,7,1099,1.777,-1.206,1.984,1.339,0.78,0.887
+"Global Hourly, hourly max/min",ERA5 inland 25.00N 55.50E,8,1131,1.345,-1.282,1.586,1.42,0.78,0.802
+"Global Hourly, hourly max/min",ERA5 inland 25.00N 55.50E,9,1075,1.396,-1.74,1.553,1.86,0.77,0.837
+"Global Hourly, hourly max/min",ERA5 inland 25.00N 55.50E,10,1107,1.029,-2.305,1.233,2.357,0.842,0.866
+"Global Hourly, hourly max/min",ERA5 inland 25.00N 55.50E,11,1046,0.432,-2.236,0.707,2.311,0.943,0.858
+"Global Hourly, hourly max/min",ERA5 inland 25.00N 55.50E,12,1081,0.176,-2.114,0.609,2.187,0.942,0.857

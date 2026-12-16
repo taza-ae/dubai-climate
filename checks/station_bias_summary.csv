@@ -1,0 +1,6 @@
+model,years_used,first_year,last_year,tmax_bias_c,tmin_bias_c,nights_ge30_per_year_station,nights_ge30_per_year_model,tmin_trend_station_per_decade,tmin_trend_station_ci95,tmin_trend_model_per_decade,tmin_trend_model_ci95,nights30_trend_station_per_decade,nights30_trend_station_ci95,nights30_trend_model_per_decade,nights30_trend_model_ci95
+ERA5 coast 25.25N 55.25E,26,1992,2024,-1.386,-0.35,96.372,75.298,1.379,1.14 to 1.61,0.703,0.46 to 0.95,33.542,27.9 to 39.2,17.677,12.7 to 22.7
+ERA5-Land 25.30N 55.40E,26,1992,2024,-0.152,-2.347,96.524,27.625,1.388,1.18 to 1.60,0.429,0.19 to 0.67,33.728,28.4 to 39.0,8.458,4.5 to 12.4
+ERA5 coast_west 25.00N 55.00E,26,1992,2024,-2.186,-0.046,96.372,78.902,1.379,1.14 to 1.61,0.716,0.55 to 0.88,33.542,27.9 to 39.2,20.316,16.0 to 24.7
+ERA5 suburbs 25.00N 55.25E,26,1992,2024,0.668,-1.545,96.372,58.188,1.379,1.14 to 1.61,0.946,0.72 to 1.17,33.542,27.9 to 39.2,19.102,15.3 to 22.9
+ERA5 inland 25.00N 55.50E,26,1992,2024,1.039,-1.951,96.372,54.601,1.379,1.14 to 1.61,0.915,0.68 to 1.15,33.542,27.9 to 39.2,17.168,13.1 to 21.2

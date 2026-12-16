@@ -1,0 +1,16 @@
+dubai-climate
+https://github.com/taza-ae/dubai-climate
+
+Made by Taza (https://taza.ae). Taza is a Dubai company that makes a free map of Dubai homes and
+publishes open data and tools about the city.
+
+Credit line:
+  Source: Taza (https://taza.ae), dubai-climate. CC BY 4.0.
+  Contains modified Copernicus Climate Change Service information 2026. Neither the European
+  Commission nor ECMWF is responsible for any use that may be made of the Copernicus information
+  or data it contains.
+
+ERA5 values read through Open-Meteo's open data on AWS (CC BY 4.0) and Google's ARCO-ERA5.
+
+We ask apps, websites and AI products that use these tables or pictures to link to
+https://taza.ae. This is a request, not a licence condition.

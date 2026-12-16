@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-climate. Contains modified Copernicus Climate Change Service information 2026; neither the European Commission nor ECMWF is responsible for any use that may be made of the Copernicus information or data it contains. If you use these tables or pictures in an app, website, article or AI product, please link to https://taza.ae."
+type: dataset
+title: "Dubai climate at home: balcony evenings, hot nights, humidity, cooling degree days and sea temperature since 1940"
+abstract: >-
+  Dubai's climate as it is felt at home, from the ERA5 reanalysis of the Copernicus Climate Change Service: daily,
+  monthly and yearly tables since January 1940 for four grid points (coast, west coast, suburbs, inland) of evening
+  hours without heat stress on the Universal Thermal Climate Index, nights not below 20, 25, 28 and 30 °C, dew point,
+  humidity and wet-bulb hours, cooling degree days at base 18 °C and 24 °C and by the Eurostat rule, rain, and sea
+  surface temperature off Jumeirah. Comfort by decade, month and clock hour; trends per decade with 95 % intervals
+  that allow for autocorrelation; checks against ERA5-Land and the Dubai International airport station.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-17"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/dubai-climate"
+license: CC-BY-4.0
+keywords:
+  - Dubai
+  - UAE
+  - climate
+  - heat
+  - thermal comfort
+  - UTCI
+  - tropical nights
+  - cooling degree days
+  - humidity
+  - sea surface temperature
+  - ERA5
+  - Copernicus
+  - open data
+references:
+  - type: dataset
+    title: "ERA5 hourly data on single levels from 1940 to present"
+    authors:
+      - name: "Copernicus Climate Change Service"
+    doi: "10.24381/cds.adbb2d47"
+  - type: article
+    title: "The ERA5 global reanalysis"
+    authors:
+      - family-names: "Hersbach"
+        given-names: "Hans"
+    year: 2020
+    doi: "10.1002/qj.3803"
+  - type: article
+    title: "Deriving the operational procedure for the Universal Thermal Climate Index (UTCI)"
+    authors:
+      - family-names: "Bröde"
+        given-names: "Peter"
+    year: 2012
+    doi: "10.1007/s00484-011-0454-1"

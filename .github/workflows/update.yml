@@ -1,0 +1,60 @@
+# Monthly update: re-reads the latest ERA5 months from Open-Meteo's open copy on AWS and rebuilds the tables.
+# Pictures in img/ and figures/ are redrawn by hand once a year (fonts differ on the runner).
+# The hourly cache is kept between runs with actions/cache; without it the first run reads everything (about 20 min).
+name: Monthly update
+
+on:
+  schedule:
+    - cron: "17 5 9 * *"      # the 9th of each month: ERA5 reaches the end of the previous month about 5 days later
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet -r requirements.txt pytest
+      - name: Restore the hourly cache
+        id: cache
+        uses: actions/cache/restore@v4
+        with:
+          path: cache
+          key: era5-${{ github.run_id }}
+          restore-keys: era5-
+      - name: Fetch
+        run: |
+          if [ -f cache/copernicus_era5__temperature_2m.parquet ]; then
+            python scripts/fetch.py --cache cache --recent
+          else
+            python scripts/fetch.py --cache cache
+          fi
+      - uses: actions/cache/save@v4
+        with:
+          path: cache
+          key: era5-${{ github.run_id }}
+      - name: Build
+        run: |
+          python scripts/build.py --cache cache --out data
+          pytest -q tests
+      - name: Commit if anything changed
+        run: |
+          if [ -n "$(git status --porcelain data docs)" ]; then
+            git config user.name "Taza"
+            git config user.email "info@taza.ae"
+            git add data docs
+            git commit -m "Monthly update: ERA5 through $(python -c 'import json;print(json.load(open("data/meta.json"))["through_month"])')"
+            git push
+          else
+            echo "Nothing new."
+          fi

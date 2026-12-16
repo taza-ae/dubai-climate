@@ -1,0 +1,21 @@
+# Data checks: every column described, ranges sane, tables agree with each other.
+name: Check data
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pandas==2.3.3 pytest
+      - run: pytest -q tests

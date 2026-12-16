@@ -1,0 +1,3 @@
+model,years_used,first_year,last_year,pleasant_evening_hours_per_year_station,pleasant_evening_hours_per_year_model,trend_station_per_decade,trend_station_ci95,trend_model_per_decade,trend_model_ci95
+ERA5 coast 25.25N 55.25E,30,1984,2024,915.576,971.882,-63.918,-80 to -47,-43.042,-59 to -27
+ERA5 inland 25.00N 55.50E,30,1984,2024,915.576,981.643,-63.918,-80 to -47,-56.294,-73 to -40

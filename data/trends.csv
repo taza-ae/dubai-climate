@@ -1,0 +1,136 @@
+point,metric,label,from_year,to_year,slope_per_decade,ci95_low,ci95_high,n_years,r1,n_effective,p_value,note
+coast,tmean_c,Mean temperature (°C),1950,2025,0.29,0.19,0.39,76,0.57,20.7,0.0,since 1950 (weaker: few observations before satellites)
+coast,tmean_c,Mean temperature (°C),1979,2025,0.46,0.33,0.6,47,0.38,21.1,0.0,satellite era (the period to trust)
+coast,tmean_c,Mean temperature (°C),1991,2025,0.56,0.35,0.76,35,0.37,15.9,0.0,last three and a half decades
+coast,tmin_mean_c,Mean daily minimum (°C),1950,2025,0.4,0.3,0.5,76,0.62,17.8,0.0,since 1950 (weaker: few observations before satellites)
+coast,tmin_mean_c,Mean daily minimum (°C),1979,2025,0.54,0.43,0.66,47,0.37,21.4,0.0,satellite era (the period to trust)
+coast,tmin_mean_c,Mean daily minimum (°C),1991,2025,0.62,0.41,0.83,35,0.47,12.6,0.0,last three and a half decades
+coast,days_tmin_ge30,Nights not below 30 °C (per year),1950,2025,10.82,8.26,13.37,76,0.48,26.9,0.0,since 1950 (weaker: few observations before satellites)
+coast,days_tmin_ge30,Nights not below 30 °C (per year),1979,2025,15.76,12.81,18.7,47,0.17,33.2,0.0,satellite era (the period to trust)
+coast,days_tmin_ge30,Nights not below 30 °C (per year),1991,2025,17.0,12.03,21.97,35,0.18,24.3,0.0,last three and a half decades
+coast,days_tmin_ge28,Nights not below 28 °C (per year),1950,2025,11.44,8.98,13.9,76,0.45,28.9,0.0,since 1950 (weaker: few observations before satellites)
+coast,days_tmin_ge28,Nights not below 28 °C (per year),1979,2025,15.06,11.72,18.4,47,0.23,29.4,0.0,satellite era (the period to trust)
+coast,days_tmin_ge28,Nights not below 28 °C (per year),1991,2025,16.62,9.73,23.5,35,0.38,15.7,0.0,last three and a half decades
+coast,evening_pleasant_hours,Pleasant evening hours: 18:00-23:59 with UTCI 9-26 °C (per year),1950,2025,-22.21,-29.39,-15.03,76,0.23,47.3,0.0,since 1950 (weaker: few observations before satellites)
+coast,evening_pleasant_hours,Pleasant evening hours: 18:00-23:59 with UTCI 9-26 °C (per year),1979,2025,-34.74,-46.8,-22.67,47,0.1,38.4,0.0,satellite era (the period to trust)
+coast,evening_pleasant_hours,Pleasant evening hours: 18:00-23:59 with UTCI 9-26 °C (per year),1991,2025,-42.01,-61.55,-22.47,35,0.07,30.6,0.0,last three and a half decades
+coast,evening_utci_le28_hours,Evening hours with UTCI up to 28 °C (per year),1950,2025,-27.73,-36.98,-18.48,76,0.37,34.8,0.0,since 1950 (weaker: few observations before satellites)
+coast,evening_utci_le28_hours,Evening hours with UTCI up to 28 °C (per year),1979,2025,-40.29,-57.31,-23.26,47,0.29,25.7,0.0,satellite era (the period to trust)
+coast,evening_utci_le28_hours,Evening hours with UTCI up to 28 °C (per year),1991,2025,-51.05,-85.5,-16.61,35,0.42,14.4,0.01,last three and a half decades
+coast,evening_utci_le32_hours,Evening hours with UTCI up to 32 °C (per year),1950,2025,-41.26,-51.75,-30.77,76,0.35,36.4,0.0,since 1950 (weaker: few observations before satellites)
+coast,evening_utci_le32_hours,Evening hours with UTCI up to 32 °C (per year),1979,2025,-56.81,-75.47,-38.15,47,0.22,30.2,0.0,satellite era (the period to trust)
+coast,evening_utci_le32_hours,Evening hours with UTCI up to 32 °C (per year),1991,2025,-68.48,-103.18,-33.78,35,0.32,18.2,0.0,last three and a half decades
+coast,dewpoint_mean_c,Mean dew point (°C),1950,2025,0.24,0.2,0.28,76,0.04,70.8,0.0,since 1950 (weaker: few observations before satellites)
+coast,dewpoint_mean_c,Mean dew point (°C),1979,2025,0.2,0.11,0.28,47,0.07,40.9,0.0,satellite era (the period to trust)
+coast,dewpoint_mean_c,Mean dew point (°C),1991,2025,0.2,0.03,0.36,35,0.2,23.6,0.02,last three and a half decades
+coast,hours_wetbulb_ge28,Hours with wet-bulb at or above 28 °C (per year),1950,2025,139.01,109.66,168.35,76,0.27,43.6,0.0,since 1950 (weaker: few observations before satellites)
+coast,hours_wetbulb_ge28,Hours with wet-bulb at or above 28 °C (per year),1979,2025,177.14,117.6,236.68,47,0.19,31.9,0.0,satellite era (the period to trust)
+coast,hours_wetbulb_ge28,Hours with wet-bulb at or above 28 °C (per year),1991,2025,208.16,101.86,314.46,35,0.26,20.7,0.0,last three and a half decades
+coast,cdd18,Cooling degree days base 18 °C (per year),1950,2025,104.33,67.68,140.98,76,0.59,19.8,0.0,since 1950 (weaker: few observations before satellites)
+coast,cdd18,Cooling degree days base 18 °C (per year),1979,2025,166.78,120.19,213.38,47,0.37,21.6,0.0,satellite era (the period to trust)
+coast,cdd18,Cooling degree days base 18 °C (per year),1991,2025,199.28,127.14,271.42,35,0.37,16.2,0.0,last three and a half decades
+coast,cdd24,Cooling degree days base 24 °C (per year),1950,2025,72.9,45.41,100.39,76,0.6,18.8,0.0,since 1950 (weaker: few observations before satellites)
+coast,cdd24,Cooling degree days base 24 °C (per year),1979,2025,115.95,82.63,149.27,47,0.37,21.7,0.0,satellite era (the period to trust)
+coast,cdd24,Cooling degree days base 24 °C (per year),1991,2025,144.25,90.85,197.65,35,0.36,16.7,0.0,last three and a half decades
+coast,sea_temp_mean_c,Sea surface temperature off Jumeirah (°C),1950,2025,0.09,0.02,0.16,76,0.47,27.1,0.01,since 1950 (weaker: few observations before satellites)
+coast,sea_temp_mean_c,Sea surface temperature off Jumeirah (°C),1979,2025,0.18,0.04,0.33,47,0.42,19.2,0.01,satellite era (the period to trust)
+coast,sea_temp_mean_c,Sea surface temperature off Jumeirah (°C),1991,2025,0.23,-0.06,0.53,35,0.5,11.6,0.11,last three and a half decades
+coast_west,tmean_c,Mean temperature (°C),1950,2025,0.27,0.17,0.37,76,0.55,22.0,0.0,since 1950 (weaker: few observations before satellites)
+coast_west,tmean_c,Mean temperature (°C),1979,2025,0.44,0.31,0.57,47,0.35,22.7,0.0,satellite era (the period to trust)
+coast_west,tmean_c,Mean temperature (°C),1991,2025,0.52,0.33,0.71,35,0.33,17.5,0.0,last three and a half decades
+coast_west,tmin_mean_c,Mean daily minimum (°C),1950,2025,0.35,0.25,0.45,76,0.63,17.4,0.0,since 1950 (weaker: few observations before satellites)
+coast_west,tmin_mean_c,Mean daily minimum (°C),1979,2025,0.52,0.42,0.63,47,0.35,22.8,0.0,satellite era (the period to trust)
+coast_west,tmin_mean_c,Mean daily minimum (°C),1991,2025,0.62,0.46,0.78,35,0.35,16.9,0.0,last three and a half decades
+coast_west,days_tmin_ge30,Nights not below 30 °C (per year),1950,2025,10.16,6.89,13.44,76,0.58,20.4,0.0,since 1950 (weaker: few observations before satellites)
+coast_west,days_tmin_ge30,Nights not below 30 °C (per year),1979,2025,16.4,13.51,19.29,47,0.19,32.1,0.0,satellite era (the period to trust)
+coast_west,days_tmin_ge30,Nights not below 30 °C (per year),1991,2025,18.35,13.21,23.49,35,0.25,20.9,0.0,last three and a half decades
+coast_west,days_tmin_ge28,Nights not below 28 °C (per year),1950,2025,10.14,7.51,12.77,76,0.48,26.7,0.0,since 1950 (weaker: few observations before satellites)
+coast_west,days_tmin_ge28,Nights not below 28 °C (per year),1979,2025,14.47,11.58,17.35,47,0.15,34.6,0.0,satellite era (the period to trust)
+coast_west,days_tmin_ge28,Nights not below 28 °C (per year),1991,2025,16.08,10.2,21.95,35,0.36,16.3,0.0,last three and a half decades
+coast_west,evening_pleasant_hours,Pleasant evening hours: 18:00-23:59 with UTCI 9-26 °C (per year),1950,2025,-21.08,-28.09,-14.06,76,0.2,50.9,0.0,since 1950 (weaker: few observations before satellites)
+coast_west,evening_pleasant_hours,Pleasant evening hours: 18:00-23:59 with UTCI 9-26 °C (per year),1979,2025,-32.58,-44.39,-20.76,47,0.1,38.8,0.0,satellite era (the period to trust)
+coast_west,evening_pleasant_hours,Pleasant evening hours: 18:00-23:59 with UTCI 9-26 °C (per year),1991,2025,-39.65,-58.75,-20.55,35,0.07,30.3,0.0,last three and a half decades
+coast_west,evening_utci_le28_hours,Evening hours with UTCI up to 28 °C (per year),1950,2025,-27.0,-35.87,-18.13,76,0.34,37.1,0.0,since 1950 (weaker: few observations before satellites)
+coast_west,evening_utci_le28_hours,Evening hours with UTCI up to 28 °C (per year),1979,2025,-38.5,-55.29,-21.7,47,0.29,25.7,0.0,satellite era (the period to trust)
+coast_west,evening_utci_le28_hours,Evening hours with UTCI up to 28 °C (per year),1991,2025,-48.89,-83.79,-13.98,35,0.42,14.1,0.01,last three and a half decades
+coast_west,evening_utci_le32_hours,Evening hours with UTCI up to 32 °C (per year),1950,2025,-41.69,-53.03,-30.35,76,0.39,33.4,0.0,since 1950 (weaker: few observations before satellites)
+coast_west,evening_utci_le32_hours,Evening hours with UTCI up to 32 °C (per year),1979,2025,-57.55,-76.54,-38.56,47,0.22,29.8,0.0,satellite era (the period to trust)
+coast_west,evening_utci_le32_hours,Evening hours with UTCI up to 32 °C (per year),1991,2025,-65.27,-99.8,-30.75,35,0.28,19.5,0.0,last three and a half decades
+coast_west,dewpoint_mean_c,Mean dew point (°C),1950,2025,0.22,0.18,0.26,76,0.01,74.1,0.0,since 1950 (weaker: few observations before satellites)
+coast_west,dewpoint_mean_c,Mean dew point (°C),1979,2025,0.18,0.11,0.26,47,0.03,43.9,0.0,satellite era (the period to trust)
+coast_west,dewpoint_mean_c,Mean dew point (°C),1991,2025,0.21,0.06,0.36,35,0.15,25.9,0.01,last three and a half decades
+coast_west,hours_wetbulb_ge28,Hours with wet-bulb at or above 28 °C (per year),1950,2025,138.32,108.12,168.51,76,0.29,42.1,0.0,since 1950 (weaker: few observations before satellites)
+coast_west,hours_wetbulb_ge28,Hours with wet-bulb at or above 28 °C (per year),1979,2025,181.47,124.12,238.82,47,0.18,32.6,0.0,satellite era (the period to trust)
+coast_west,hours_wetbulb_ge28,Hours with wet-bulb at or above 28 °C (per year),1991,2025,211.69,113.11,310.27,35,0.22,22.3,0.0,last three and a half decades
+coast_west,cdd18,Cooling degree days base 18 °C (per year),1950,2025,96.72,62.13,131.32,76,0.56,21.1,0.0,since 1950 (weaker: few observations before satellites)
+coast_west,cdd18,Cooling degree days base 18 °C (per year),1979,2025,158.03,114.53,201.53,47,0.34,23.3,0.0,satellite era (the period to trust)
+coast_west,cdd18,Cooling degree days base 18 °C (per year),1991,2025,186.76,120.56,252.96,35,0.32,18.0,0.0,last three and a half decades
+coast_west,cdd24,Cooling degree days base 24 °C (per year),1950,2025,68.23,42.3,94.16,76,0.58,19.9,0.0,since 1950 (weaker: few observations before satellites)
+coast_west,cdd24,Cooling degree days base 24 °C (per year),1979,2025,110.7,79.75,141.65,47,0.34,23.3,0.0,satellite era (the period to trust)
+coast_west,cdd24,Cooling degree days base 24 °C (per year),1991,2025,135.51,85.8,185.22,35,0.32,17.9,0.0,last three and a half decades
+suburbs,tmean_c,Mean temperature (°C),1950,2025,0.37,0.24,0.5,76,0.61,18.6,0.0,since 1950 (weaker: few observations before satellites)
+suburbs,tmean_c,Mean temperature (°C),1979,2025,0.58,0.44,0.73,47,0.37,21.5,0.0,satellite era (the period to trust)
+suburbs,tmean_c,Mean temperature (°C),1991,2025,0.7,0.51,0.89,35,0.28,19.5,0.0,last three and a half decades
+suburbs,tmin_mean_c,Mean daily minimum (°C),1950,2025,0.54,0.4,0.68,76,0.66,15.3,0.0,since 1950 (weaker: few observations before satellites)
+suburbs,tmin_mean_c,Mean daily minimum (°C),1979,2025,0.74,0.62,0.86,47,0.34,23.0,0.0,satellite era (the period to trust)
+suburbs,tmin_mean_c,Mean daily minimum (°C),1991,2025,0.85,0.68,1.02,35,0.34,17.2,0.0,last three and a half decades
+suburbs,days_tmin_ge30,Nights not below 30 °C (per year),1950,2025,9.6,7.36,11.83,76,0.46,27.8,0.0,since 1950 (weaker: few observations before satellites)
+suburbs,days_tmin_ge30,Nights not below 30 °C (per year),1979,2025,15.14,13.16,17.11,47,0.0,47.0,0.0,satellite era (the period to trust)
+suburbs,days_tmin_ge30,Nights not below 30 °C (per year),1991,2025,17.97,14.85,21.09,35,0.0,35.0,0.0,last three and a half decades
+suburbs,days_tmin_ge28,Nights not below 28 °C (per year),1950,2025,13.03,9.92,16.13,76,0.55,22.4,0.0,since 1950 (weaker: few observations before satellites)
+suburbs,days_tmin_ge28,Nights not below 28 °C (per year),1979,2025,18.46,15.82,21.09,47,0.14,35.7,0.0,satellite era (the period to trust)
+suburbs,days_tmin_ge28,Nights not below 28 °C (per year),1991,2025,20.15,15.62,24.68,35,0.18,24.1,0.0,last three and a half decades
+suburbs,evening_pleasant_hours,Pleasant evening hours: 18:00-23:59 with UTCI 9-26 °C (per year),1950,2025,-26.6,-34.46,-18.74,76,0.27,43.9,0.0,since 1950 (weaker: few observations before satellites)
+suburbs,evening_pleasant_hours,Pleasant evening hours: 18:00-23:59 with UTCI 9-26 °C (per year),1979,2025,-42.61,-55.65,-29.57,47,0.2,31.3,0.0,satellite era (the period to trust)
+suburbs,evening_pleasant_hours,Pleasant evening hours: 18:00-23:59 with UTCI 9-26 °C (per year),1991,2025,-52.76,-73.31,-32.21,35,0.16,25.2,0.0,last three and a half decades
+suburbs,evening_utci_le28_hours,Evening hours with UTCI up to 28 °C (per year),1950,2025,-32.78,-42.68,-22.87,76,0.4,32.7,0.0,since 1950 (weaker: few observations before satellites)
+suburbs,evening_utci_le28_hours,Evening hours with UTCI up to 28 °C (per year),1979,2025,-46.73,-64.22,-29.25,47,0.33,23.8,0.0,satellite era (the period to trust)
+suburbs,evening_utci_le28_hours,Evening hours with UTCI up to 28 °C (per year),1991,2025,-61.38,-94.37,-28.39,35,0.43,14.1,0.0,last three and a half decades
+suburbs,evening_utci_le32_hours,Evening hours with UTCI up to 32 °C (per year),1950,2025,-47.42,-59.19,-35.65,76,0.42,31.0,0.0,since 1950 (weaker: few observations before satellites)
+suburbs,evening_utci_le32_hours,Evening hours with UTCI up to 32 °C (per year),1979,2025,-66.6,-84.51,-48.69,47,0.24,28.5,0.0,satellite era (the period to trust)
+suburbs,evening_utci_le32_hours,Evening hours with UTCI up to 32 °C (per year),1991,2025,-76.6,-110.2,-43.01,35,0.33,17.6,0.0,last three and a half decades
+suburbs,dewpoint_mean_c,Mean dew point (°C),1950,2025,0.29,0.23,0.36,76,0.06,67.4,0.0,since 1950 (weaker: few observations before satellites)
+suburbs,dewpoint_mean_c,Mean dew point (°C),1979,2025,0.14,0.03,0.26,47,0.04,43.1,0.02,satellite era (the period to trust)
+suburbs,dewpoint_mean_c,Mean dew point (°C),1991,2025,0.13,-0.09,0.35,35,0.18,24.3,0.23,last three and a half decades
+suburbs,hours_wetbulb_ge28,Hours with wet-bulb at or above 28 °C (per year),1950,2025,93.39,74.14,112.64,76,0.18,53.3,0.0,since 1950 (weaker: few observations before satellites)
+suburbs,hours_wetbulb_ge28,Hours with wet-bulb at or above 28 °C (per year),1979,2025,113.43,70.45,156.4,47,0.11,38.0,0.0,satellite era (the period to trust)
+suburbs,hours_wetbulb_ge28,Hours with wet-bulb at or above 28 °C (per year),1991,2025,131.02,53.48,208.55,35,0.15,25.8,0.0,last three and a half decades
+suburbs,cdd18,Cooling degree days base 18 °C (per year),1950,2025,128.29,82.43,174.15,76,0.63,17.2,0.0,since 1950 (weaker: few observations before satellites)
+suburbs,cdd18,Cooling degree days base 18 °C (per year),1979,2025,205.7,157.83,253.57,47,0.35,22.4,0.0,satellite era (the period to trust)
+suburbs,cdd18,Cooling degree days base 18 °C (per year),1991,2025,246.45,183.97,308.92,35,0.25,20.9,0.0,last three and a half decades
+suburbs,cdd24,Cooling degree days base 24 °C (per year),1950,2025,91.38,57.13,125.63,76,0.62,17.7,0.0,since 1950 (weaker: few observations before satellites)
+suburbs,cdd24,Cooling degree days base 24 °C (per year),1979,2025,146.2,109.8,182.6,47,0.36,22.2,0.0,satellite era (the period to trust)
+suburbs,cdd24,Cooling degree days base 24 °C (per year),1991,2025,181.72,131.24,232.19,35,0.27,20.2,0.0,last three and a half decades
+inland,tmean_c,Mean temperature (°C),1950,2025,0.39,0.26,0.51,76,0.58,20.1,0.0,since 1950 (weaker: few observations before satellites)
+inland,tmean_c,Mean temperature (°C),1979,2025,0.6,0.45,0.75,47,0.36,22.1,0.0,satellite era (the period to trust)
+inland,tmean_c,Mean temperature (°C),1991,2025,0.72,0.53,0.91,35,0.26,20.8,0.0,last three and a half decades
+inland,tmin_mean_c,Mean daily minimum (°C),1950,2025,0.57,0.46,0.68,76,0.59,19.5,0.0,since 1950 (weaker: few observations before satellites)
+inland,tmin_mean_c,Mean daily minimum (°C),1979,2025,0.73,0.61,0.85,47,0.33,23.6,0.0,satellite era (the period to trust)
+inland,tmin_mean_c,Mean daily minimum (°C),1991,2025,0.82,0.65,0.99,35,0.31,18.3,0.0,last three and a half decades
+inland,days_tmin_ge30,Nights not below 30 °C (per year),1950,2025,9.05,7.02,11.07,76,0.44,29.2,0.0,since 1950 (weaker: few observations before satellites)
+inland,days_tmin_ge30,Nights not below 30 °C (per year),1979,2025,13.99,12.04,15.94,47,0.0,47.0,0.0,satellite era (the period to trust)
+inland,days_tmin_ge30,Nights not below 30 °C (per year),1991,2025,16.14,13.03,19.26,35,0.0,35.0,0.0,last three and a half decades
+inland,days_tmin_ge28,Nights not below 28 °C (per year),1950,2025,12.7,9.85,15.56,76,0.49,26.2,0.0,since 1950 (weaker: few observations before satellites)
+inland,days_tmin_ge28,Nights not below 28 °C (per year),1979,2025,18.01,15.08,20.95,47,0.16,34.1,0.0,satellite era (the period to trust)
+inland,days_tmin_ge28,Nights not below 28 °C (per year),1991,2025,18.97,13.76,24.19,35,0.22,22.1,0.0,last three and a half decades
+inland,evening_pleasant_hours,Pleasant evening hours: 18:00-23:59 with UTCI 9-26 °C (per year),1950,2025,-26.47,-35.24,-17.69,76,0.33,38.1,0.0,since 1950 (weaker: few observations before satellites)
+inland,evening_pleasant_hours,Pleasant evening hours: 18:00-23:59 with UTCI 9-26 °C (per year),1979,2025,-44.27,-58.4,-30.14,47,0.24,28.5,0.0,satellite era (the period to trust)
+inland,evening_pleasant_hours,Pleasant evening hours: 18:00-23:59 with UTCI 9-26 °C (per year),1991,2025,-57.7,-78.11,-37.29,35,0.18,24.5,0.0,last three and a half decades
+inland,evening_utci_le28_hours,Evening hours with UTCI up to 28 °C (per year),1950,2025,-33.84,-44.82,-22.85,76,0.46,28.5,0.0,since 1950 (weaker: few observations before satellites)
+inland,evening_utci_le28_hours,Evening hours with UTCI up to 28 °C (per year),1979,2025,-51.43,-69.34,-33.51,47,0.36,22.3,0.0,satellite era (the period to trust)
+inland,evening_utci_le28_hours,Evening hours with UTCI up to 28 °C (per year),1991,2025,-67.0,-98.19,-35.82,35,0.42,14.4,0.0,last three and a half decades
+inland,evening_utci_le32_hours,Evening hours with UTCI up to 32 °C (per year),1950,2025,-46.85,-60.04,-33.66,76,0.47,27.4,0.0,since 1950 (weaker: few observations before satellites)
+inland,evening_utci_le32_hours,Evening hours with UTCI up to 32 °C (per year),1979,2025,-72.12,-87.88,-56.37,47,0.2,31.5,0.0,satellite era (the period to trust)
+inland,evening_utci_le32_hours,Evening hours with UTCI up to 32 °C (per year),1991,2025,-82.99,-111.27,-54.7,35,0.25,21.0,0.0,last three and a half decades
+inland,dewpoint_mean_c,Mean dew point (°C),1950,2025,0.32,0.25,0.4,76,0.08,64.1,0.0,since 1950 (weaker: few observations before satellites)
+inland,dewpoint_mean_c,Mean dew point (°C),1979,2025,0.14,0.0,0.27,47,0.06,41.3,0.04,satellite era (the period to trust)
+inland,dewpoint_mean_c,Mean dew point (°C),1991,2025,0.11,-0.14,0.35,35,0.19,23.7,0.38,last three and a half decades
+inland,hours_wetbulb_ge28,Hours with wet-bulb at or above 28 °C (per year),1950,2025,67.19,53.01,81.37,76,0.18,53.0,0.0,since 1950 (weaker: few observations before satellites)
+inland,hours_wetbulb_ge28,Hours with wet-bulb at or above 28 °C (per year),1979,2025,82.07,49.0,115.13,47,0.11,37.7,0.0,satellite era (the period to trust)
+inland,hours_wetbulb_ge28,Hours with wet-bulb at or above 28 °C (per year),1991,2025,96.0,35.69,156.31,35,0.17,24.7,0.0,last three and a half decades
+inland,cdd18,Cooling degree days base 18 °C (per year),1950,2025,130.99,86.75,175.23,76,0.61,18.4,0.0,since 1950 (weaker: few observations before satellites)
+inland,cdd18,Cooling degree days base 18 °C (per year),1979,2025,207.63,159.74,255.52,47,0.34,23.3,0.0,satellite era (the period to trust)
+inland,cdd18,Cooling degree days base 18 °C (per year),1991,2025,249.35,189.0,309.71,35,0.21,22.7,0.0,last three and a half decades
+inland,cdd24,Cooling degree days base 24 °C (per year),1950,2025,92.34,59.72,124.96,76,0.6,19.0,0.0,since 1950 (weaker: few observations before satellites)
+inland,cdd24,Cooling degree days base 24 °C (per year),1979,2025,145.63,108.98,182.29,47,0.35,22.5,0.0,satellite era (the period to trust)
+inland,cdd24,Cooling degree days base 24 °C (per year),1991,2025,181.75,131.93,231.56,35,0.25,21.0,0.0,last three and a half decades

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When is it pleasant outside in Dubai? Month by hour, decade by decade · Taza</title>
+<meta name="description" content="Pick a month and an hour: see how often Dubai's evenings and nights were free of heat stress in each decade since 1940. ERA5 reanalysis, UTCI comfort index. Open data by Taza.">
+<link rel="canonical" href="https://taza-ae.github.io/dubai-climate/">
+<style>
+:root{--bg:#fbf6ea;--card:#fff;--fg:#14213d;--muted:#5b6b7f;--line:#e6dfcf;--navy:#102a52;--teal:#094a68;--mint:#7fd6c2;--orange:#f47a3c}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1d3a;--card:#102a52;--fg:#f3f6f8;--muted:#a9bccb;--line:#1e3456}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.45 'Helvetica Neue',Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:860px;margin:0 auto;padding:22px 16px 40px}
+.kick{color:var(--teal);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+@media (prefers-color-scheme:dark){.kick{color:var(--mint)}}
+h1{font-size:clamp(24px,5vw,34px);line-height:1.1;margin:6px 0 8px}
+p.lead{color:var(--muted);margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:0 0 14px}
+.lab{font-size:13px;color:var(--muted);font-weight:700;margin:0 0 8px;text-transform:uppercase;letter-spacing:.04em}
+.months{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+@media(min-width:620px){.months{grid-template-columns:repeat(12,1fr)}}
+button.m{border:1px solid var(--line);background:transparent;color:var(--fg);border-radius:10px;padding:9px 0;font:inherit;font-size:14px;cursor:pointer}
+button.m[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+@media (prefers-color-scheme:dark){button.m[aria-pressed=true]{background:var(--mint);color:var(--navy);border-color:var(--mint)}}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+input[type=range]{flex:1;min-width:200px;accent-color:var(--orange)}
+.hour{font-size:28px;font-weight:700;min-width:84px}
+select{font:inherit;font-size:15px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);max-width:100%}
+.answer{font-size:clamp(18px,3.6vw,22px);line-height:1.35;margin:4px 0 14px}
+.answer b{color:var(--orange)}
+.bars{display:grid;grid-template-columns:86px 1fr 52px;gap:7px 10px;align-items:center}
+.dec{font-size:14px;color:var(--muted);text-align:right}
+.track{height:22px;background:var(--line);border-radius:6px;overflow:hidden}
+.fill{height:100%;background:var(--teal);border-radius:6px;transition:width .35s}
+@media (prefers-color-scheme:dark){.fill{background:var(--mint)}}
+.fill.weak{opacity:.45}
+.fill.last{background:var(--orange)}
+.pct{font-weight:700;font-size:15px}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+.strip{display:grid;grid-template-columns:44px repeat(24,1fr);gap:2px;font-size:10px;color:var(--muted)}
+.strip div.c{height:18px;border-radius:2px;cursor:pointer}
+.strip div.c.sel{outline:2px solid var(--orange);outline-offset:-1px}
+.strip .hl{text-align:center}
+a{color:inherit}
+footer{font-size:13px;color:var(--muted);margin-top:22px;line-height:1.5}
+</style>
+</head>
+<body>
+<main>
+<div class="kick">Taza · Dubai climate at home</div>
+<h1>When is it pleasant to sit outside in Dubai?</h1>
+<p class="lead">Pick a month and an hour. The bars show how often that hour was free of heat stress, decade by decade, since 1940.</p>
+
+<div class="card">
+  <div class="lab">Month</div>
+  <div class="months" id="months"></div>
+</div>
+
+<div class="card">
+  <div class="lab">Hour (Dubai time)</div>
+  <div class="row"><div class="hour" id="hourLabel">20:00</div><input type="range" id="hour" min="0" max="23" value="20" aria-label="Hour of the day"></div>
+  <div class="row" style="margin-top:10px">
+    <select id="point" aria-label="Where"></select>
+    <select id="limit" aria-label="Comfort limit"></select>
+  </div>
+</div>
+
+<div class="card">
+  <div class="answer" id="answer"></div>
+  <div class="bars" id="bars"></div>
+  <div class="note">Decades before 1979 are paler: ERA5 had no satellite data then and is less certain. The last decade is not finished.</div>
+</div>
+
+<div class="card">
+  <div class="lab" id="stripLab">Every hour of this month</div>
+  <div class="strip" id="strip"></div>
+  <div class="note">Top row: 1980s. Bottom row: the latest decade. Darker means more hours free of heat stress. Tap an hour to pick it.</div>
+</div>
+
+<footer>
+<p><b>How it is measured.</b> The Universal Thermal Climate Index (UTCI) combines air temperature, humidity and wind into a
+"feels like" temperature for a person outdoors. "No thermal stress" is UTCI between 9 and 26 °C. We assume shade (a covered
+balcony, or after sunset), so midday hours in the sun feel hotter than shown. Values are for one ERA5 grid cell about
+28 km across; the coastal cell is part sea, which keeps it a little cooler and more humid than streets inland.
+Checked against the Dubai International airport station: ERA5 shows somewhat more pleasant evenings in spring and
+autumn than the station does. <a href="https://github.com/taza-ae/dubai-climate/blob/main/METHOD.md">Method and limits</a>.</p>
+<p>Source: Taza (<a href="https://taza.ae/">https://taza.ae</a>), dubai-climate. Contains modified Copernicus Climate Change Service
+information. ERA5 data via Open-Meteo on AWS Open Data. Neither the European Commission nor ECMWF is responsible for any use
+that may be made of the Copernicus information or data it contains. Data and text CC BY 4.0.</p>
+<p>Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+<a href="https://taza.ae/">Open the map</a> · <a href="https://github.com/taza-ae/dubai-climate">Data on GitHub</a></p>
+</footer>
+</main>
+<script>
+const MONTHS=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const LONG=["January","February","March","April","May","June","July","August","September","October","November","December"];
+let D,st={m:10,h:20,p:"coast",l:"pleasant"};
+const $=id=>document.getElementById(id);
+function pad(h){return String(h).padStart(2,"0")+":00"}
+function val(dec,m,h){const a=D.data[st.p][st.l][dec];return a?a[m*24+h]:null}
+function render(){
+  $("hourLabel").textContent=pad(st.h);
+  [...$("months").children].forEach((b,i)=>b.setAttribute("aria-pressed",i===st.m));
+  const decs=D.decades, last=decs[decs.length-1], base=decs.indexOf(1980);
+  let html="";
+  decs.forEach((d,k)=>{const v=val(k,st.m,st.h);const pct=v==null?"–":v+"%";
+    const cls=d<1980?"weak":(k===decs.length-1?"last":"");
+    const lab=k===decs.length-1?d+"s*":d+"s";
+    html+=`<div class="dec">${lab}</div><div class="track"><div class="fill ${cls}" style="width:${v||0}%"></div></div><div class="pct">${pct}</div>`});
+  $("bars").innerHTML=html;
+  const a=val(base,st.m,st.h), b=val(decs.length-1,st.m,st.h);
+  const where=D.points.find(p=>p.point===st.p).label;
+  const lim=D.limits.find(x=>x.key===st.l).short;
+  $("answer").innerHTML=`${LONG[st.m]} at ${pad(st.h)}, ${where}: ${lim} <b>${a}%</b> of the time in the 1980s and <b>${b}%</b> in ${last}–${D.through.slice(0,4)}.`;
+  // strip
+  let s=`<div></div>`; for(let h=0;h<24;h++) s+=`<div class="hl">${h%3===0?h:""}</div>`;
+  [[base,"1980s"],[decs.length-1,last+"s"]].forEach(([k,lab])=>{s+=`<div>${lab}</div>`;
+    for(let h=0;h<24;h++){const v=val(k,st.m,h)||0;s+=`<div class="c${h===st.h?" sel":""}" data-h="${h}" title="${pad(h)}: ${v}%" style="background:${col(v)}"></div>`}});
+  $("strip").innerHTML=s; $("stripLab").textContent="Every hour of "+LONG[st.m];
+  history.replaceState(null,"",`#m=${st.m+1}&h=${st.h}&p=${st.p}&l=${st.l}`);
+}
+function col(v){const t=v/100;const a=[16,42,82],b=[127,214,194],c=[234,248,242];
+  const m=t<.6?a.map((x,i)=>x+(b[i]-x)*t/.6):b.map((x,i)=>x+(c[i]-x)*(t-.6)/.4);return `rgb(${m.map(Math.round).join(",")})`}
+fetch("comfort.json").then(r=>r.json()).then(j=>{D=j;
+  const q=new URLSearchParams(location.hash.slice(1));
+  if(q.get("m"))st.m=Math.min(11,Math.max(0,+q.get("m")-1)); if(q.get("h"))st.h=Math.min(23,Math.max(0,+q.get("h")));
+  if(D.data[q.get("p")])st.p=q.get("p"); if(q.get("l")&&D.data.coast[q.get("l")])st.l=q.get("l");
+  $("months").innerHTML=MONTHS.map((m,i)=>`<button class="m" data-m="${i}">${m}</button>`).join("");
+  $("months").onclick=e=>{if(e.target.dataset.m){st.m=+e.target.dataset.m;render()}};
+  $("hour").value=st.h; $("hour").oninput=e=>{st.h=+e.target.value;render()};
+  $("point").innerHTML=D.points.map(p=>`<option value="${p.point}">${p.label}</option>`).join(""); $("point").value=st.p;
+  $("point").onchange=e=>{st.p=e.target.value;render()};
+  $("limit").innerHTML=D.limits.map(l=>`<option value="${l.key}">${l.label}</option>`).join(""); $("limit").value=st.l;
+  $("limit").onchange=e=>{st.l=e.target.value;render()};
+  $("strip").onclick=e=>{if(e.target.dataset.h){st.h=+e.target.dataset.h;$("hour").value=st.h;render()}};
+  render();
+});
+</script>
+</body>
+</html>

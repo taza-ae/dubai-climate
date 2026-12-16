@@ -1,0 +1,59 @@
+{
+ "through_month": "2026-11",
+ "last_complete_year": 2025,
+ "points": [
+  {
+   "point": "coast",
+   "source": "ERA5",
+   "cell": "25.25N_55.25E",
+   "lat": 25.25,
+   "lon": 55.25,
+   "land_fraction": 0.42,
+   "covers": "Downtown, Business Bay, Jumeirah, Deira and the airport; the cell is part sea"
+  },
+  {
+   "point": "coast_west",
+   "source": "ERA5",
+   "cell": "25.00N_55.00E",
+   "lat": 25.0,
+   "lon": 55.0,
+   "land_fraction": 0.48,
+   "covers": "Dubai Marina, JLT, Palm Jumeirah and Jebel Ali; the cell is part sea"
+  },
+  {
+   "point": "suburbs",
+   "source": "ERA5",
+   "cell": "25.00N_55.25E",
+   "lat": 25.0,
+   "lon": 55.25,
+   "land_fraction": 0.86,
+   "covers": "Al Barsha South, Dubai Hills, JVC, Motor City, Arabian Ranches"
+  },
+  {
+   "point": "inland",
+   "source": "ERA5",
+   "cell": "25.00N_55.50E",
+   "lat": 25.0,
+   "lon": 55.5,
+   "land_fraction": 1.0,
+   "covers": "Academic City, Al Warqa east, desert edge; all land"
+  }
+ ],
+ "sea_cell": {
+  "name": "25.25N_55.00E",
+  "lat": 25.25,
+  "lon": 55.0
+ },
+ "evening_hours_local": [
+  18,
+  19,
+  20,
+  21,
+  22,
+  23
+ ],
+ "utci_pleasant_band_c": [
+  9.0,
+  26.0
+ ]
+}
