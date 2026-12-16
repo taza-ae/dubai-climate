@@ -309,6 +309,11 @@ def build(name, ref=None, src=None, hf_user="taza-ae", kaggle_user="tazaae"):
         if base in seen:
             sys.exit(f"two files named {base}: {seen[base]} and {rel}")
         seen[base] = rel
+        if base.endswith(".csv.gz"):
+            # Kaggle unpacks gzip CSVs on upload; send them unpacked so names and descriptions agree
+            with gzip.open(os.path.join(src, rel), "rb") as fi, open(os.path.join(kg, base[:-3]), "wb") as fo:
+                shutil.copyfileobj(fi, fo)
+            continue
         shutil.copy2(os.path.join(src, rel), os.path.join(kg, base))
     open(os.path.join(kg, "NOTICE"), "w", encoding="utf-8").write(notice(ed, ref, src))
     desc = render(card, "kaggle", src, ctx)
@@ -494,7 +499,6 @@ def check(name, hf_user, kaggle_user):
         api = kaggle_api()
         files = api.dataset_list_files(f"{kaggle_user}/{name}", page_size=200).files
         names = sorted(f.name for f in files)
-        # Kaggle unpacks name.csv.gz and keeps it as name.csv
         want_k = sorted(kaggle_name(f) for f in os.listdir(os.path.join(BUILD, name, "kaggle")) if f != "dataset-metadata.json")
         missing = set(want_k) - set(names)
         log(f"kaggle: {len(names)} files" + (f", missing {sorted(missing)}" if missing else ""))

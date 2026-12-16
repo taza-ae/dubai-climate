@@ -152,7 +152,7 @@ release.
   title        = {Dubai climate at home: balcony evenings, hot nights, humidity, cooling degree days and sea temperature since 1940},
   year         = {2026},
   howpublished = {\url{https://github.com/taza-ae/dubai-climate}},
-  note         = {Version 1.0.2. Contains modified Copernicus Climate Change Service information 2026}
+  note         = {Version 1.0.3. Contains modified Copernicus Climate Change Service information 2026}
 }
 ```
 
