@@ -3,7 +3,7 @@
   "github": "taza-ae/dubai-climate",
   "doi": "",
   "title": "Dubai Climate at Home Since 1940",
-  "subtitle": "Balcony evenings, hot nights, humidity, cooling degree days and sea temperature, monthly from ERA5",
+  "subtitle": "Balcony evenings, hot nights, cooling degree days and sea temperature (ERA5)",
   "pretty_name": "Dubai climate at home, since 1940",
   "licence": {
     "hf": {
@@ -86,9 +86,9 @@
   "notebook_title": "Dubai climate at home: starter notebook",
   "credit_line": "Source: Taza (https://taza.ae), dubai-climate. Contains modified Copernicus Climate Change Service information 2026.",
   "notebook_tags": [
-    "weather and climate",
     "asia",
-    "data visualization",
-    "beginner"
+    "beginner",
+    "pandas",
+    "geography"
   ]
 }

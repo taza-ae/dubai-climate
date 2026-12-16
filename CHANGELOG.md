@@ -2,6 +2,12 @@
 
 The monthly update adds one month to the tables; those commits are not listed here.
 
+## v1.0.1
+
+No change to the data. Shorter Kaggle subtitle and notebook tags Kaggle accepts. The `daily.csv.gz` of the first
+monthly run differs from v1.0.0's build in the last rounded digit of 21 of about 127,000 rows (Linux against macOS
+floating point); monthly and yearly tables are identical.
+
 ## v1.0.0
 
 First release. ERA5 through November 2026; last complete year 2025.
