@@ -15,6 +15,7 @@ import argparse
 import csv
 import fnmatch
 import glob
+import gzip
 import io
 import json
 import os
@@ -182,6 +183,11 @@ def column_type(values):
     return "string"
 
 
+def kaggle_name(base):
+    """Kaggle unpacks a gzip CSV on upload and keeps it under the name without .gz."""
+    return base[:-3] if base.endswith(".csv.gz") else base
+
+
 def resources(name, folder):
     """Every file of the Kaggle folder with its description; tables with every column in file order."""
     path = os.path.join(EDITIONS, name, "columns.json")
@@ -191,9 +197,10 @@ def resources(name, folder):
     for base in sorted(os.listdir(folder)):
         if base not in told:
             sys.exit(f"{name}: columns.json has no description of {base}")
-        item = {"path": base, "description": told[base]["description"]}
-        if base.endswith(".csv"):
-            with open(os.path.join(folder, base), encoding="utf-8-sig", newline="") as f:
+        item = {"path": kaggle_name(base), "description": told[base]["description"]}
+        if base.endswith((".csv", ".csv.gz")):
+            opener = gzip.open if base.endswith(".gz") else open
+            with opener(os.path.join(folder, base), "rt", encoding="utf-8-sig", newline="") as f:
                 head, *rows = list(csv.reader(f))
             lost = [c for c in head if c not in told[base]["columns"]]
             if lost:
@@ -485,9 +492,10 @@ def check(name, hf_user, kaggle_user):
         ok = False
     try:
         api = kaggle_api()
-        files = api.dataset_list_files(f"{kaggle_user}/{name}").files
+        files = api.dataset_list_files(f"{kaggle_user}/{name}", page_size=200).files
         names = sorted(f.name for f in files)
-        want_k = sorted(f for f in os.listdir(os.path.join(BUILD, name, "kaggle")) if f != "dataset-metadata.json")
+        # Kaggle unpacks name.csv.gz and keeps it as name.csv
+        want_k = sorted(kaggle_name(f) for f in os.listdir(os.path.join(BUILD, name, "kaggle")) if f != "dataset-metadata.json")
         missing = set(want_k) - set(names)
         log(f"kaggle: {len(names)} files" + (f", missing {sorted(missing)}" if missing else ""))
         ok &= not missing

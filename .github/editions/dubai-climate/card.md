@@ -25,7 +25,7 @@ Synced from [GitHub]({{RELEASE_URL}}) ({{REF}}); what changed in each release is
 |---|---|
 | `monthly.csv` | One row per point and month: temperature, dew point, humidity, hot nights at 20, 25, 28 and 30 °C, hot days, wet-bulb and dew-point hours, pleasant evening hours under five comfort limits, cooling degree days (base 18 °C, 24 °C, Eurostat), rain, sea temperature |
 | `yearly.csv` | The same per complete year |
-| `daily.csv.gz` | The same per day |
+| <!--hf-->`daily.csv.gz`<!--/hf--><!--kaggle-->`daily.csv`<!--/kaggle--> | The same per day |
 | `comfort_by_decade_month_hour.csv` | Share of comfortable hours for every decade, month and clock hour |
 | `normals.csv`, `decades.csv` | 1991-2020 normals beside the last ten years; decade means |
 | `trends.csv` | Trends per decade since 1950, 1979 and 1991, with 95 % intervals |

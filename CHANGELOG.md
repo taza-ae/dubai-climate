@@ -2,6 +2,11 @@
 
 The monthly update adds one month to the tables; those commits are not listed here.
 
+## v1.0.2
+
+No change to the data. Kaggle edition: file and column descriptions name `daily.csv` (Kaggle unpacks the gzip
+file on upload); the edition card reads without hard line breaks.
+
 ## v1.0.1
 
 No change to the data. Shorter Kaggle subtitle and notebook tags Kaggle accepts. The `daily.csv.gz` of the first
