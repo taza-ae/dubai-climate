@@ -6,23 +6,89 @@
   "subtitle": "Balcony evenings, hot nights, humidity, cooling degree days and sea temperature, monthly from ERA5",
   "pretty_name": "Dubai climate at home, since 1940",
   "licence": {
-    "hf": {"license": "cc-by-4.0"},
+    "hf": {
+      "license": "cc-by-4.0"
+    },
     "kaggle": "CC-BY-4.0",
     "kaggle_fallback": "other"
   },
-  "files": ["data/monthly.csv", "data/yearly.csv", "data/daily.csv.gz", "data/comfort_by_decade_month_hour.csv", "data/normals.csv", "data/decades.csv", "data/trends.csv", "data/balcony_threshold_sensitivity.csv", "data/meta.json", "checks/*.csv", "DATA.md", "METHOD.md", "FACTS.md", "LICENSE.md", "NOTICE", "CHANGELOG.md", "CITATION.cff", "llms.txt"],
-  "hf_images": ["img/balcony-calendar.png", "img/hot-nights.png"],
+  "files": [
+    "data/monthly.csv",
+    "data/yearly.csv",
+    "data/daily.csv.gz",
+    "data/comfort_by_decade_month_hour.csv",
+    "data/normals.csv",
+    "data/decades.csv",
+    "data/trends.csv",
+    "data/balcony_threshold_sensitivity.csv",
+    "data/meta.json",
+    "checks/*.csv",
+    "DATA.md",
+    "METHOD.md",
+    "FACTS.md",
+    "LICENSE.md",
+    "NOTICE",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "llms.txt"
+  ],
+  "hf_images": [
+    "img/balcony-calendar.png",
+    "img/hot-nights.png"
+  ],
   "cover": ".github/social-preview.png",
-  "hf_tags": ["dubai", "uae", "climate", "weather", "heat", "thermal-comfort", "utci", "cooling-degree-days", "era5", "copernicus", "time-series", "tabular", "open-data"],
+  "hf_tags": [
+    "dubai",
+    "uae",
+    "climate",
+    "weather",
+    "heat",
+    "thermal-comfort",
+    "utci",
+    "cooling-degree-days",
+    "era5",
+    "copernicus",
+    "time-series",
+    "tabular",
+    "open-data"
+  ],
   "hf_size": "100K<n<1M",
   "hf_configs": [
-    {"config_name": "monthly", "data_files": "data/monthly.csv", "default": true},
-    {"config_name": "yearly", "data_files": "data/yearly.csv"},
-    {"config_name": "daily", "data_files": "data/daily.csv.gz"},
-    {"config_name": "comfort_by_decade_month_hour", "data_files": "data/comfort_by_decade_month_hour.csv"},
-    {"config_name": "trends", "data_files": "data/trends.csv"}
+    {
+      "config_name": "monthly",
+      "data_files": "data/monthly.csv",
+      "default": true
+    },
+    {
+      "config_name": "yearly",
+      "data_files": "data/yearly.csv"
+    },
+    {
+      "config_name": "daily",
+      "data_files": "data/daily.csv.gz"
+    },
+    {
+      "config_name": "comfort_by_decade_month_hour",
+      "data_files": "data/comfort_by_decade_month_hour.csv"
+    },
+    {
+      "config_name": "trends",
+      "data_files": "data/trends.csv"
+    }
   ],
-  "kaggle_keywords": ["weather and climate", "earth and nature", "time series analysis", "asia", "tabular"],
+  "kaggle_keywords": [
+    "weather and climate",
+    "earth and nature",
+    "time series analysis",
+    "asia",
+    "tabular"
+  ],
   "notebook_title": "Dubai climate at home: starter notebook",
-  "credit_line": "Source: Taza (https://taza.ae), dubai-climate. Contains modified Copernicus Climate Change Service information 2026."
+  "credit_line": "Source: Taza (https://taza.ae), dubai-climate. Contains modified Copernicus Climate Change Service information 2026.",
+  "notebook_tags": [
+    "weather and climate",
+    "asia",
+    "data visualization",
+    "beginner"
+  ]
 }

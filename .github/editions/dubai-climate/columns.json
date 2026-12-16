@@ -1,0 +1,334 @@
+{
+ "monthly.csv": {
+  "description": "One row per point and month since January 1940: temperature, humidity, hot nights, pleasant evening hours, cooling degree days, rain, sea temperature.",
+  "columns": {
+   "point": "One of coast, coast_west, suburbs, inland",
+   "year": "Calendar year",
+   "month": "Calendar month, 1-12",
+   "days": "Days in the month with all 24 hours",
+   "tmean_c": "Mean of the daily mean temperatures, °C",
+   "tmax_mean_c": "Mean of the daily maximum temperatures, °C",
+   "tmin_mean_c": "Mean of the daily minimum temperatures, °C",
+   "tmax_c": "Highest hourly temperature of the month, °C",
+   "tmin_c": "Lowest hourly temperature of the month, °C",
+   "dewpoint_mean_c": "Mean dew point at 2 m, °C",
+   "rh_mean_pct": "Mean relative humidity, %, from temperature and dew point (Magnus formula, Alduchov and Eskridge 1996)",
+   "days_tmin_ge20": "Days whose minimum stayed at or above 20 °C (\"tropical nights\" in the usual international sense)",
+   "days_tmin_ge25": "Days whose minimum stayed at or above 25 °C",
+   "days_tmin_ge28": "Days whose minimum stayed at or above 28 °C",
+   "days_tmin_ge30": "Days whose minimum stayed at or above 30 °C: nights that never cool down",
+   "days_tmax_ge35": "Days with a maximum of 35 °C or more",
+   "days_tmax_ge40": "Days with a maximum of 40 °C or more",
+   "days_tmax_ge45": "Days with a maximum of 45 °C or more",
+   "rain_days_1mm": "Days with 1 mm of rain or more",
+   "hours_wetbulb_ge28": "Hours with a wet-bulb temperature of 28 °C or more (Stull 2011 formula): sticky, hard-to-cool air",
+   "hours_dewpoint_ge24": "Hours with a dew point of 24 °C or more: air that feels oppressive",
+   "evening_hours": "Evening hours in the month (6 x days)",
+   "evening_pleasant_hours": "Evening hours with UTCI above 9 °C and up to 26 °C",
+   "evening_utci_le24_hours": "Evening hours with UTCI up to 24 °C",
+   "evening_utci_le26_hours": "Evening hours with UTCI up to 26 °C (includes the rare cold hours below 9 °C)",
+   "evening_utci_le28_hours": "Evening hours with UTCI up to 28 °C",
+   "evening_utci_le30_hours": "Evening hours with UTCI up to 30 °C",
+   "evening_utci_le32_hours": "Evening hours with UTCI up to 32 °C (the top of \"moderate heat stress\")",
+   "evening_pleasant_share": "evening_pleasant_hours / evening_hours, 0 to 1",
+   "evening_utci_mean_c": "Mean evening UTCI, °C",
+   "cdd18": "Cooling degree days, base 18 °C",
+   "cdd24": "Cooling degree days, base 24 °C",
+   "cdd_eurostat": "Cooling degree days by the Eurostat rule: daily mean minus 21 °C on days whose mean is above 24 °C, else 0",
+   "precip_mm": "Total precipitation, mm",
+   "complete": "1 if every day of the month is present, else 0 (the last month is complete; January 1940 lacks its first day)",
+   "sea_temp_c": "Mean sea surface temperature at 25.25° N 55.00° E, °C, from three samples (the 5th, 15th and 25th at 12:00 UTC)",
+   "sea_temp_samples": "Number of sea temperature samples in the month (3, fewer only in the last month)"
+  }
+ },
+ "yearly.csv": {
+  "description": "The monthly measures per point and complete year.",
+  "columns": {
+   "point": "One of coast, coast_west, suburbs, inland",
+   "year": "Calendar year",
+   "days": "Days in the month with all 24 hours",
+   "tmean_c": "Mean of the daily mean temperatures, °C",
+   "tmax_mean_c": "Mean of the daily maximum temperatures, °C",
+   "tmin_mean_c": "Mean of the daily minimum temperatures, °C",
+   "tmax_c": "Highest hourly temperature of the month, °C",
+   "tmin_c": "Lowest hourly temperature of the month, °C",
+   "dewpoint_mean_c": "Mean dew point at 2 m, °C",
+   "rh_mean_pct": "Mean relative humidity, %, from temperature and dew point (Magnus formula, Alduchov and Eskridge 1996)",
+   "days_tmin_ge20": "Days whose minimum stayed at or above 20 °C (\"tropical nights\" in the usual international sense)",
+   "days_tmin_ge25": "Days whose minimum stayed at or above 25 °C",
+   "days_tmin_ge28": "Days whose minimum stayed at or above 28 °C",
+   "days_tmin_ge30": "Days whose minimum stayed at or above 30 °C: nights that never cool down",
+   "days_tmax_ge35": "Days with a maximum of 35 °C or more",
+   "days_tmax_ge40": "Days with a maximum of 40 °C or more",
+   "days_tmax_ge45": "Days with a maximum of 45 °C or more",
+   "rain_days_1mm": "Days with 1 mm of rain or more",
+   "hours_wetbulb_ge28": "Hours with a wet-bulb temperature of 28 °C or more (Stull 2011 formula): sticky, hard-to-cool air",
+   "hours_dewpoint_ge24": "Hours with a dew point of 24 °C or more: air that feels oppressive",
+   "evening_hours": "Evening hours in the month (6 x days)",
+   "evening_pleasant_hours": "Evening hours with UTCI above 9 °C and up to 26 °C",
+   "evening_utci_le24_hours": "Evening hours with UTCI up to 24 °C",
+   "evening_utci_le26_hours": "Evening hours with UTCI up to 26 °C (includes the rare cold hours below 9 °C)",
+   "evening_utci_le28_hours": "Evening hours with UTCI up to 28 °C",
+   "evening_utci_le30_hours": "Evening hours with UTCI up to 30 °C",
+   "evening_utci_le32_hours": "Evening hours with UTCI up to 32 °C (the top of \"moderate heat stress\")",
+   "evening_pleasant_share": "evening_pleasant_hours / evening_hours, 0 to 1",
+   "evening_utci_mean_c": "Mean evening UTCI, °C",
+   "cdd18": "Cooling degree days, base 18 °C",
+   "cdd24": "Cooling degree days, base 24 °C",
+   "cdd_eurostat": "Cooling degree days by the Eurostat rule: daily mean minus 21 °C on days whose mean is above 24 °C, else 0",
+   "precip_mm": "Total precipitation, mm",
+   "sea_temp_mean_c": "Mean of the twelve monthly sea temperatures, °C",
+   "sea_temp_warmest_month_c": "Warmest monthly sea temperature of the year, °C",
+   "sea_temp_months": "Months with a sea temperature (12)",
+   "complete": "1 if every day of the month is present, else 0 (the last month is complete; January 1940 lacks its first day)"
+  }
+ },
+ "daily.csv.gz": {
+  "description": "The same measures per point and local day (UTC+4), gzip CSV.",
+  "columns": {
+   "date": "Local date, YYYY-MM-DD",
+   "point": "One of coast, coast_west, suburbs, inland",
+   "tmean_c": "Mean of the 24 hourly temperatures, °C",
+   "tmax_c": "Highest hourly temperature, °C",
+   "tmin_c": "Lowest hourly temperature, °C",
+   "dewpoint_mean_c": "Mean dew point, °C",
+   "rh_mean_pct": "Mean relative humidity, %",
+   "wind_mean_ms": "Mean wind speed at 10 m, m/s",
+   "wetbulb_max_c": "Highest hourly wet-bulb temperature, °C",
+   "utci_max_c": "Highest hourly UTCI (shade), °C",
+   "utci_min_c": "Lowest hourly UTCI (shade), °C",
+   "precip_mm": "Precipitation, mm",
+   "hours_wetbulb_ge28": "Hours with wet-bulb 28 °C or more",
+   "hours_dewpoint_ge24": "Hours with dew point 24 °C or more",
+   "evening_hours": "Evening hours present (6)",
+   "evening_utci_mean_c": "Mean UTCI over the six evening hours, °C",
+   "evening_pleasant_hours": "Evening hours with UTCI above 9 and up to 26 °C (0-6)",
+   "evening_utci_le24_hours": "Evening hours with UTCI up to 24 °C (0-6)",
+   "evening_utci_le26_hours": "Evening hours with UTCI up to 26 °C (0-6)",
+   "evening_utci_le28_hours": "Evening hours with UTCI up to 28 °C (0-6)",
+   "evening_utci_le30_hours": "Evening hours with UTCI up to 30 °C (0-6)",
+   "evening_utci_le32_hours": "Evening hours with UTCI up to 32 °C (0-6)",
+   "cdd18": "Cooling degree days of the day, base 18 °C: max(0, tmean_c − 18)",
+   "cdd24": "Base 24 °C: max(0, tmean_c − 24)",
+   "cdd_eurostat": "tmean_c − 21 if tmean_c > 24, else 0"
+  }
+ },
+ "comfort_by_decade_month_hour.csv": {
+  "description": "Share of comfortable hours (UTCI) for every point, decade, month and clock hour.",
+  "columns": {
+   "point": "One of coast, coast_west, suburbs, inland",
+   "decade": "First year of the decade: 1940 = 1940-1949. The latest decade is not finished",
+   "month": "1-12",
+   "hour": "Local clock hour, 0-23",
+   "hours": "Hourly values behind the row (about 300 for a full decade)",
+   "share_pleasant": "Share of those hours with UTCI above 9 and up to 26 °C, 0 to 1",
+   "share_utci_le24": "Share with UTCI up to 24 °C",
+   "share_utci_le26": "Share with UTCI up to 26 °C",
+   "share_utci_le28": "Share with UTCI up to 28 °C",
+   "share_utci_le30": "Share with UTCI up to 30 °C",
+   "share_utci_le32": "Share with UTCI up to 32 °C",
+   "utci_median_c": "Median UTCI of those hours, °C"
+  }
+ },
+ "normals.csv": {
+  "description": "1991-2020 normals beside the last ten complete years, per point and month.",
+  "columns": {
+   "point": "One of coast, coast_west, suburbs, inland",
+   "month": "1-12",
+   "last10_years": "The years averaged in the _last10 columns, for example 2016-2025",
+   "tmean_c_1991_2020": "Mean of the daily mean temperatures, °C; mean over 1991-2020",
+   "tmean_c_last10": "Mean of the daily mean temperatures, °C; mean over the last ten complete years",
+   "tmax_mean_c_1991_2020": "Mean of the daily maximum temperatures, °C; mean over 1991-2020",
+   "tmax_mean_c_last10": "Mean of the daily maximum temperatures, °C; mean over the last ten complete years",
+   "tmin_mean_c_1991_2020": "Mean of the daily minimum temperatures, °C; mean over 1991-2020",
+   "tmin_mean_c_last10": "Mean of the daily minimum temperatures, °C; mean over the last ten complete years",
+   "dewpoint_mean_c_1991_2020": "Mean dew point at 2 m, °C; mean over 1991-2020",
+   "dewpoint_mean_c_last10": "Mean dew point at 2 m, °C; mean over the last ten complete years",
+   "days_tmin_ge30_1991_2020": "Days whose minimum stayed at or above 30 °C: nights that never cool down; mean over 1991-2020",
+   "days_tmin_ge30_last10": "Days whose minimum stayed at or above 30 °C: nights that never cool down; mean over the last ten complete years",
+   "days_tmax_ge40_1991_2020": "Days with a maximum of 40 °C or more; mean over 1991-2020",
+   "days_tmax_ge40_last10": "Days with a maximum of 40 °C or more; mean over the last ten complete years",
+   "evening_pleasant_hours_1991_2020": "Evening hours with UTCI above 9 °C and up to 26 °C; mean over 1991-2020",
+   "evening_pleasant_hours_last10": "Evening hours with UTCI above 9 °C and up to 26 °C; mean over the last ten complete years",
+   "evening_pleasant_share_1991_2020": "evening_pleasant_hours / evening_hours, 0 to 1; mean over 1991-2020",
+   "evening_pleasant_share_last10": "evening_pleasant_hours / evening_hours, 0 to 1; mean over the last ten complete years",
+   "hours_wetbulb_ge28_1991_2020": "Hours with a wet-bulb temperature of 28 °C or more (Stull 2011 formula): sticky, hard-to-cool air; mean over 1991-2020",
+   "hours_wetbulb_ge28_last10": "Hours with a wet-bulb temperature of 28 °C or more (Stull 2011 formula): sticky, hard-to-cool air; mean over the last ten complete years",
+   "cdd18_1991_2020": "Cooling degree days, base 18 °C; mean over 1991-2020",
+   "cdd18_last10": "Cooling degree days, base 18 °C; mean over the last ten complete years",
+   "cdd24_1991_2020": "Cooling degree days, base 24 °C; mean over 1991-2020",
+   "cdd24_last10": "Cooling degree days, base 24 °C; mean over the last ten complete years",
+   "sea_temp_c_1991_2020": "Mean sea surface temperature at 25.25° N 55.00° E, °C, from three samples (the 5th, 15th and 25th at 12:00 UTC); mean over 1991-2020",
+   "sea_temp_c_last10": "Mean sea surface temperature at 25.25° N 55.00° E, °C, from three samples (the 5th, 15th and 25th at 12:00 UTC); mean over the last ten complete years",
+   "precip_mm_1991_2020": "Total precipitation, mm; mean over 1991-2020",
+   "precip_mm_last10": "Total precipitation, mm; mean over the last ten complete years"
+  }
+ },
+ "decades.csv": {
+  "description": "Decade means of the yearly table.",
+  "columns": {
+   "point": "One of coast, coast_west, suburbs, inland",
+   "decade": "First year of the decade",
+   "years": "Complete years in the decade (10, fewer for the latest)",
+   "tmean_c": "Mean of the daily mean temperatures, °C",
+   "tmin_mean_c": "Mean of the daily minimum temperatures, °C",
+   "days_tmin_ge30": "Days whose minimum stayed at or above 30 °C: nights that never cool down",
+   "days_tmin_ge28": "Days whose minimum stayed at or above 28 °C",
+   "evening_pleasant_hours": "Evening hours with UTCI above 9 °C and up to 26 °C",
+   "evening_utci_le28_hours": "Evening hours with UTCI up to 28 °C",
+   "evening_utci_le32_hours": "Evening hours with UTCI up to 32 °C (the top of \"moderate heat stress\")",
+   "dewpoint_mean_c": "Mean dew point at 2 m, °C",
+   "hours_wetbulb_ge28": "Hours with a wet-bulb temperature of 28 °C or more (Stull 2011 formula): sticky, hard-to-cool air",
+   "cdd18": "Cooling degree days, base 18 °C",
+   "cdd24": "Cooling degree days, base 24 °C",
+   "sea_temp_mean_c": "Mean yearly sea temperature, °C"
+  }
+ },
+ "trends.csv": {
+  "description": "Trends per decade since 1950, 1979 and 1991 with 95 % intervals adjusted for autocorrelation.",
+  "columns": {
+   "point": "One of coast, coast_west, suburbs, inland (sea temperature only on coast rows)",
+   "metric": "Column of yearly.csv the trend is fitted to",
+   "label": "The metric in words, with its unit",
+   "from_year": "First year of the fit: 1950, 1979 or 1991",
+   "to_year": "Last year of the fit: the last complete year",
+   "slope_per_decade": "Change per ten years, in the metric's unit",
+   "ci95_low": "Lower end of the 95 % interval of the slope",
+   "ci95_high": "Upper end of the 95 % interval",
+   "n_years": "Years in the fit",
+   "r1": "Lag-1 autocorrelation of the residuals (negative values set to 0)",
+   "n_effective": "Effective number of independent years",
+   "p_value": "Two-sided p-value of the slope against zero, with the effective sample size",
+   "note": "Which period this is and how far to trust it"
+  }
+ },
+ "balcony_threshold_sensitivity.csv": {
+  "description": "Pleasant evening hours under comfort limits from 24 to 32 °C, 1980s against the last ten years.",
+  "columns": {
+   "point": "One of coast, coast_west, suburbs, inland",
+   "utci_upper_c": "Upper UTCI limit: 24, 26, 28, 30 or 32 °C",
+   "hours_per_year_1980s": "Mean evening hours a year at or under the limit, 1980-1989",
+   "hours_per_year_last10": "The same over the last ten complete years",
+   "change_pct": "Percentage change between the two",
+   "trend_1979_per_decade": "Trend since 1979, hours per decade",
+   "trend_ci95_low": "Lower end of its 95 % interval",
+   "trend_ci95_high": "Upper end of its 95 % interval"
+  }
+ },
+ "grid_cells_compared.csv": {
+  "description": "Every ERA5 and ERA5-Land grid cell over Dubai compared, 1979 to the last complete year.",
+  "columns": {
+   "point": "ERA5 point name, or land_downtown (25.2° N 55.3° E), land_marina (25.1° N 55.2° E), land_airport (25.3° N 55.4° E), land_inland (25.0° N 55.5° E)",
+   "source": "ERA5 or ERA5-Land",
+   "cell": "Grid point, latitude and longitude",
+   "from_year": "First year compared",
+   "to_year": "Last year compared",
+   "tmax_mean_c": "Mean daily maximum, °C",
+   "tmin_mean_c": "Mean daily minimum, °C",
+   "nights_tmin_ge28_per_year": "Days a year with a minimum of 28 °C or more",
+   "nights_tmin_ge30_per_year": "Days a year with a minimum of 30 °C or more",
+   "nights_ge30_1979_1988": "The same, mean of 1979-1988",
+   "nights_ge30_last10": "The same, mean of the last ten years",
+   "tmin_trend_per_decade": "Trend of the yearly mean minimum, °C per decade",
+   "tmin_trend_ci95_low": "Lower end of the 95 % interval",
+   "tmin_trend_ci95_high": "Upper end of the 95 % interval",
+   "nights30_trend_per_decade": "Trend of nights at or above 30 °C, days per decade",
+   "nights30_trend_ci95_low": "Lower end of the 95 % interval",
+   "nights30_trend_ci95_high": "Upper end of the 95 % interval"
+  }
+ },
+ "station_bias_daily_by_month.csv": {
+  "description": "Grid points against the Dubai International airport station, daily max and min, by month.",
+  "columns": {
+   "station_source": "GHCN-Daily max/min (the station's reported daily extremes) or Global Hourly, hourly max/min (highest and lowest of the hourly reports, local day, 20 or more reports)",
+   "model": "Grid point compared",
+   "month": "1-12",
+   "days": "Matched days",
+   "tmax_bias_c": "Mean of grid minus station daily maximum, °C (negative = grid cooler)",
+   "tmin_bias_c": "Mean of grid minus station daily minimum, °C",
+   "tmax_mae_c": "Mean absolute difference of daily maxima, °C",
+   "tmin_mae_c": "Mean absolute difference of daily minima, °C",
+   "tmax_corr": "Correlation of daily maxima",
+   "tmin_corr": "Correlation of daily minima"
+  }
+ },
+ "station_bias_summary.csv": {
+  "description": "Grid points against the airport station: yearly hot-night counts and trends.",
+  "columns": {
+   "model": "Grid point compared",
+   "years_used": "Years used",
+   "first_year": "First year used",
+   "last_year": "Last year used",
+   "tmax_bias_c": "Mean grid minus station daily maximum, °C",
+   "tmin_bias_c": "Mean grid minus station daily minimum, °C",
+   "nights_ge30_per_year_station": "Station nights at or above 30 °C a year (matched days, scaled to 365)",
+   "nights_ge30_per_year_model": "The grid's count on the same days",
+   "tmin_trend_station_per_decade": "Station trend of the yearly mean minimum, °C per decade",
+   "tmin_trend_station_ci95": "Its 95 % interval",
+   "tmin_trend_model_per_decade": "Grid trend over the same years",
+   "tmin_trend_model_ci95": "Its 95 % interval",
+   "nights30_trend_station_per_decade": "Station trend of nights at or above 30 °C, days per decade",
+   "nights30_trend_station_ci95": "Its 95 % interval",
+   "nights30_trend_model_per_decade": "Grid trend over the same years",
+   "nights30_trend_model_ci95": "Its 95 % interval"
+  }
+ },
+ "station_bias_evening_by_month.csv": {
+  "description": "Grid points against the airport station in the evening hours, by month.",
+  "columns": {
+   "model": "Grid point compared",
+   "month": "1-12",
+   "evening_hours_matched": "Matched evening hours",
+   "first_year": "First year with matched hours",
+   "last_year": "Last year with matched hours",
+   "t_bias_c": "Grid minus station temperature, °C",
+   "dewpoint_bias_c": "Grid minus station dew point, °C",
+   "wind_bias_ms": "Grid minus station wind speed, m/s",
+   "utci_bias_c": "Grid minus station UTCI (both shade), °C",
+   "pleasant_share_station": "Share of matched hours that were pleasant by the station's readings",
+   "pleasant_share_model": "The same by the grid"
+  }
+ },
+ "station_bias_evening_summary.csv": {
+  "description": "Grid points against the airport station: pleasant evening hours a year and their trend.",
+  "columns": {
+   "model": "Grid point compared",
+   "years_used": "Years used",
+   "first_year": "First year used",
+   "last_year": "Last year used",
+   "pleasant_evening_hours_per_year_station": "Station, scaled to a full year of evenings",
+   "pleasant_evening_hours_per_year_model": "Grid, same hours",
+   "trend_station_per_decade": "Station trend, hours per decade",
+   "trend_station_ci95": "Its 95 % interval",
+   "trend_model_per_decade": "Grid trend over the same years",
+   "trend_model_ci95": "Its 95 % interval"
+  }
+ },
+ "meta.json": {
+  "description": "Build facts: last month included, last complete year, the four points."
+ },
+ "DATA.md": {
+  "description": "Every column of every file."
+ },
+ "METHOD.md": {
+  "description": "How the tables are made, and their limits."
+ },
+ "FACTS.md": {
+  "description": "Ten one-line facts with period and source."
+ },
+ "LICENSE.md": {
+  "description": "Licences: data CC BY 4.0, code MIT."
+ },
+ "NOTICE": {
+  "description": "Attribution notices (Copernicus, Open-Meteo, NOAA)."
+ },
+ "CHANGELOG.md": {
+  "description": "What changed in each release."
+ },
+ "CITATION.cff": {
+  "description": "How to cite."
+ },
+ "llms.txt": {
+  "description": "Short summary for AI assistants."
+ }
+}
