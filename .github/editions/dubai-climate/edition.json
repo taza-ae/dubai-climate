@@ -1,7 +1,7 @@
 {
   "name": "dubai-climate",
   "github": "taza-ae/dubai-climate",
-  "doi": "",
+  "doi": "10.5281/zenodo.25318298",
   "title": "Dubai Climate at Home Since 1940",
   "subtitle": "Balcony evenings, hot nights, cooling degree days and sea temperature (ERA5)",
   "pretty_name": "Dubai climate at home, since 1940",

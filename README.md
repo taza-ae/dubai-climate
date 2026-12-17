@@ -4,6 +4,8 @@
 
 # Dubai climate at home, month by month since 1940
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25318298.svg)](https://doi.org/10.5281/zenodo.25318298)
+
 Dubai's weather as it is felt at home: how many evenings are cool enough to sit on a balcony, how many nights never
 drop below 30 °C, how humid the air is, how much cooling a home needs, and how warm the sea is. Every month since
 1940, for the coast, the suburbs and inland, from the ERA5 reanalysis of the Copernicus Climate Change Service.
@@ -141,6 +143,7 @@ days and the sea, for four parts of the city, by day, month and year, with the s
 
 ## Also on
 
+[Zenodo](https://doi.org/10.5281/zenodo.25318298) ·
 [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-climate) ·
 [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-climate)
 
@@ -152,6 +155,7 @@ days and the sea, for four parts of the city, by day, month and year, with the s
   title        = {Dubai climate at home: balcony evenings, hot nights, humidity, cooling degree days and sea temperature since 1940},
   year         = {2026},
   howpublished = {\url{https://github.com/taza-ae/dubai-climate}},
+  doi          = {10.5281/zenodo.25318298},
   note         = {Version 1.0.4. Contains modified Copernicus Climate Change Service information 2026}
 }
 ```
