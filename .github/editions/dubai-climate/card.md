@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/dubai-climate"><img src="img/cover.png" alt="Dubai climate at home: balcony evenings, hot nights, humidity, cooling degree days and sea temperature since 1940. By Taza." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Dubai climate at home, month by month since 1940
@@ -9,6 +11,7 @@ Dubai's weather as it is felt at home: how many evenings are cool enough to sit 
 **On Dubai's coast, nights that stay at or above 30 °C rose from 39 a year in the 1980s to 89 a year in 2016-2025, and evening hours comfortable enough to sit outside fell from 1,042 to 930 a year** (ERA5, coastal grid point). The Dubai International airport station shows a steeper rise, so these figures are on the low side.
 
 **[Map of Dubai home prices and rents](https://taza.ae/)** · [GitHub]({{GITHUB_URL}}) (scripts that rebuild everything) · [Pick a month and an hour](https://taza-ae.github.io/dubai-climate/) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-climate)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-climate)<!--/kaggle-->
 
 <!--hf-->
@@ -82,6 +85,20 @@ Limits, in short: a grid cell is not a street and does not model the city's own 
 - The code on GitHub is MIT.
 
 Credit line: `{{CREDIT}}`
+
+To cite: Taza, "Dubai climate at home: balcony evenings, hot nights, humidity, cooling degree days and sea temperature since 1940",
+{{GITHUB_URL}}, doi:{{DOI}}.
+
+```bibtex
+@misc{taza_dubai_climate,
+  author       = {{Taza}},
+  title        = {Dubai climate at home: balcony evenings, hot nights, humidity, cooling degree days and sea temperature since 1940},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/dubai-climate}},
+  doi          = {{{DOI}}},
+  note         = {Source: Taza (https://taza.ae), dubai-climate}
+}
+```
 
 ## ملخص بالعربية
 

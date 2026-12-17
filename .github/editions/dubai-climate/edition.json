@@ -84,6 +84,7 @@
     "tabular"
   ],
   "notebook_title": "Dubai climate at home: starter notebook",
+  "update_frequency": "monthly",
   "sources": "ERA5 hourly reanalysis of the Copernicus Climate Change Service, read from the open copies of Open-Meteo on AWS and ARCO-ERA5 on Google Cloud (CC BY 4.0). Records of the Dubai International airport weather station are used only for comparison.",
   "credit_line": "Source: Taza (https://taza.ae), dubai-climate. Contains modified Copernicus Climate Change Service information 2026.",
   "notebook_tags": [
