@@ -141,8 +141,8 @@ days and the sea, for four parts of the city, by day, month and year, with the s
 
 ## Also on
 
-Hugging Face and Kaggle editions are prepared in [`.github/editions/`](.github/editions/) and are synced from each
-release.
+[Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-climate) ·
+[Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-climate)
 
 ## How to cite
 
