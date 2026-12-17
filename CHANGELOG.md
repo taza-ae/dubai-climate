@@ -2,6 +2,10 @@
 
 The monthly update adds one month to the tables; those commits are not listed here.
 
+## v1.0.4
+
+- First release archived on Zenodo, with a DOI. No change in the data.
+
 ## v1.0.3
 
 No change to the data. Kaggle edition: the daily table is sent unpacked as `daily.csv`, with its file and column
