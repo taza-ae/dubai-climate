@@ -203,15 +203,15 @@ endorsed this work.
 
 ## More open data from Taza
 
-- [dubai-home-running-costs](https://github.com/taza-ae/dubai-home-running-costs): what a Dubai home costs to run,
-  power and cooling bills included.
-- [dubai-coastline](https://github.com/taza-ae/dubai-coastline): Dubai's shoreline every year since 1984 and the land
-  each island added.
-- [dubai-sunlight](https://github.com/taza-ae/dubai-sunlight): hours of sun on each side of a Dubai home, month by
-  month.
-- [dubai-net-rental-yields](https://github.com/taza-ae/dubai-net-rental-yields): what Dubai homes earn after service
-  charges, by area.
-- The whole library: [github.com/taza-ae](https://github.com/taza-ae).
+- [Dubai sunlight](https://github.com/taza-ae/dubai-sunlight): hours and strength of sun on each side of a home,
+  month by month
+- [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
+  sewerage fees, Salik and parking as data, with Python and JavaScript libraries
+- [Dubai from space](https://github.com/taza-ae/dubai-from-space): green and built-up area of the city by year,
+  from satellite data
+- [Dubai's coastline](https://github.com/taza-ae/dubai-coastline): the shoreline year by year since 1984 and the
+  land each island added
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On taza.ae: [prices and rents in every building and area](https://taza.ae/dubai/), for example
 [Dubai Marina](https://taza.ae/dubai/dubai-marina/) on the coast, and [buying a home in Dubai](https://taza.ae/buy/).

@@ -23,6 +23,7 @@ import re
 import shutil
 import sys
 import tarfile
+import time
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -253,6 +254,9 @@ def py_to_ipynb(path):
 def build(name, ref=None, src=None, hf_user="taza-ae", kaggle_user="tazaae"):
     ed = json.load(open(os.path.join(EDITIONS, name, "edition.json"), encoding="utf-8"))
     card = open(os.path.join(EDITIONS, name, "card.md"), encoding="utf-8").read()
+    for key, low, high in (("title", 6, 50), ("subtitle", 20, 80), ("notebook_title", 5, 50)):  # Kaggle's limits
+        if key in ed and not low <= len(ed[key]) <= high:
+            sys.exit(f"{name}: {key} has {len(ed[key])} characters, Kaggle takes {low} to {high}")
     if src is None:
         ref = ref or latest_release(ed["github"])
         src = fetch_source(ed["github"], ref, os.path.join(BUILD, name, "src"))
@@ -437,6 +441,20 @@ def kaggle_metadata_update(api, ref_id, meta_path):
         sys.exit(f"kaggle metadata update refused: {errors}")
 
 
+def kaggle_wait_ready(api, ref_id, first=45, limit=600):
+    """Kaggle drops file descriptions sent while a new version is still being processed."""
+    time.sleep(first)
+    end = time.time() + limit
+    while time.time() < end:
+        try:
+            if "ready" in str(api.dataset_status(ref_id)).lower():
+                return
+        except Exception:
+            pass  # a new dataset is not visible at once
+        time.sleep(15)
+    sys.exit(f"kaggle: {ref_id} not ready after {limit} s, descriptions not sent")
+
+
 def upload_kaggle(name, ed, ref, kaggle_user):
     api = kaggle_api()
     folder = os.path.join(BUILD, name, "kaggle")
@@ -448,7 +466,6 @@ def upload_kaggle(name, ed, ref, kaggle_user):
         exists = False
     if exists:
         api.dataset_create_version(folder, version_notes=f"Sync from GitHub release {ref}", dir_mode="skip")
-        kaggle_metadata_update(api, ref_id, os.path.join(folder, "dataset-metadata.json"))
     else:
         try:
             api.dataset_create_new(folder, public=True, dir_mode="skip")
@@ -461,10 +478,15 @@ def upload_kaggle(name, ed, ref, kaggle_user):
             json.dump(meta, open(meta_p, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
             log("kaggle: licence name refused, used fallback", ed["licence"]["kaggle_fallback"])
             api.dataset_create_new(folder, public=True, dir_mode="skip")
+    kaggle_wait_ready(api, ref_id)
+    kaggle_metadata_update(api, ref_id, os.path.join(folder, "dataset-metadata.json"))
     log(f"kaggle: https://www.kaggle.com/datasets/{ref_id}")
 
 
 def upload_notebook(name, kaggle_user):
+    if not os.path.isdir(os.path.join(BUILD, name, "notebook")):
+        log("kaggle notebook: this edition has none")
+        return
     api = kaggle_api()
     r = api.kernels_push(os.path.join(BUILD, name, "notebook"))
     if getattr(r, "error", ""):
