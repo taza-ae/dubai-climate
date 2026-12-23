@@ -46,7 +46,7 @@ The four points are ERA5 grid cells about 28 km across:
 | `suburbs` | Al Barsha South, Dubai Hills, JVC, Motor City | 86 % |
 | `inland` | Academic City, desert edge | 100 % |
 
-Main columns: `days_tmin_ge30` (days whose minimum stays at or above 30 °C), `evening_pleasant_hours` (hours from 18:00 to midnight local time with UTCI 9-26 °C, no thermal stress, in the shade), `evening_pleasant_share`, `cdd18` (cooling degree days, base 18 °C, from the mean of 24 hourly values), `sea_temp_c` (ERA5 sea surface temperature off Jumeirah, coast rows only). Every other column is in `DATA.md`.
+Main columns: `days_tmin_ge30` (days whose minimum stays at or above 30 °C), `evening_pleasant_hours` (hours from 18:00 to midnight local time with UTCI 9-26 °C, no thermal stress, in the shade), `evening_pleasant_share`, `cdd18` (cooling degree days, base 18 °C, from the mean of 24 hourly values), `sea_temp_c` (ERA5 sea surface temperature off Jumeirah, the same value on every point's rows). Every other column is in `DATA.md`.
 
 ## Load it
 
