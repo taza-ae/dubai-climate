@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/"><img src="img/cover.webp" alt="Dubai climate at home: balcony evenings, hot nights, humidity, cooling degree days and sea temperature since 1940. By Taza." width="100%"></a>
+  <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-climate&utm_content=readme-cover"><img src="img/cover.webp" alt="Dubai climate at home: balcony evenings, hot nights, humidity, cooling degree days and sea temperature since 1940. By Taza." width="100%"></a>
 </p>
 
 # Dubai climate at home, month by month since 1940
@@ -215,10 +215,10 @@ endorsed this work.
   from satellite data
 - [Dubai's coastline](https://github.com/taza-ae/dubai-coastline): the shoreline year by year since 1984 and the
   land each island added
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-climate&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-On taza.ae: [prices and rents in every building and area](https://taza.ae/dubai/), for example
-[Dubai Marina](https://taza.ae/dubai/dubai-marina/) on the coast, and [buying a home in Dubai](https://taza.ae/buy/).
+On taza.ae: [prices and rents in every building and area](https://taza.ae/dubai/?utm_source=github&utm_medium=referral&utm_campaign=dubai-climate&utm_content=readme), for example
+[Dubai Marina](https://taza.ae/dubai/dubai-marina/?utm_source=github&utm_medium=referral&utm_campaign=dubai-climate&utm_content=readme) on the coast, and [buying a home in Dubai](https://taza.ae/buy/?utm_source=github&utm_medium=referral&utm_campaign=dubai-climate&utm_content=readme).
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
 [https://taza.ae/](https://taza.ae/)
