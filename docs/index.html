@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>When is it pleasant outside in Dubai? Month by hour, decade by decade · Taza</title>
 <meta name="description" content="Pick a month and an hour: see how often Dubai's evenings and nights were free of heat stress in each decade since 1940. ERA5 reanalysis, UTCI comfort index. Open data by Taza.">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://taza-ae.github.io/dubai-climate/">
 <style>
 :root{--bg:#fbf6ea;--card:#fff;--fg:#14213d;--muted:#5b6b7f;--line:#e6dfcf;--navy:#102a52;--teal:#094a68;--mint:#7fd6c2;--orange:#f47a3c}
@@ -44,13 +45,14 @@ select{font:inherit;font-size:15px;padding:8px 10px;border-radius:10px;border:1p
 .strip .hl{text-align:center}
 a{color:inherit}
 footer{font-size:13px;color:var(--muted);margin-top:22px;line-height:1.5}
+aside{margin:28px 0 16px;padding:18px 20px;border-left:4px solid #47bda2;background:rgba(104,181,166,.11);border-radius:0 14px 14px 0;font-size:16px;line-height:1.55}aside h2{font-size:1.2em;margin:0}aside p{margin:10px 0 0}aside a{text-decoration:underline;text-underline-offset:3px;color:inherit}
 </style>
 </head>
 <body>
 <main>
 <div class="kick">Taza · Dubai climate at home</div>
 <h1>When is it pleasant to sit outside in Dubai?</h1>
-<p class="lead">Pick a month and an hour. The bars show how often that hour was free of heat stress, decade by decade, since 1940.</p>
+<p class="lead">Pick a month and an hour. I counted how often that hour was free of heat stress, decade by decade, since 1940.</p>
 
 <div class="card">
   <div class="lab">Month</div>
@@ -78,9 +80,13 @@ footer{font-size:13px;color:var(--muted);margin-top:22px;line-height:1.5}
   <div class="note">Top row: 1980s. Bottom row: the latest decade. Darker means more hours free of heat stress. Tap an hour to pick it.</div>
 </div>
 
+<aside>
+<h2>How much shade does a neighbourhood have?</h2>
+<p>I can’t tell from this weather grid. A single cell covers many neighbourhoods. In <a href="https://taza.ae/open-data/dubai-from-space/">my satellite maps of Dubai’s vegetation</a> I can pick out green patches at 30 m resolution. Those patches include lawns as well as trees, so I avoid using them as a measure of shade.</p>
+</aside>
 <footer>
 <p><b>How it is measured.</b> The Universal Thermal Climate Index (UTCI) combines air temperature, humidity and wind into a
-"feels like" temperature for a person outdoors. "No thermal stress" is UTCI between 9 and 26 °C. We assume shade (a covered
+"feels like" temperature for a person outdoors. "No thermal stress" is UTCI between 9 and 26 °C. I assume shade (a covered
 balcony, or after sunset), so midday hours in the sun feel hotter than shown. Values are for one ERA5 grid cell about
 28 km across; the coastal cell is part sea, which keeps it a little cooler and more humid than streets inland.
 Checked against the Dubai International airport station: ERA5 shows somewhat more pleasant evenings in spring and
@@ -88,7 +94,7 @@ autumn than the station does. <a href="https://github.com/taza-ae/dubai-climate/
 <p>Source: Taza (<a href="https://taza.ae/">https://taza.ae</a>), dubai-climate. Contains modified Copernicus Climate Change Service
 information. ERA5 data via Open-Meteo on AWS Open Data. Neither the European Commission nor ECMWF is responsible for any use
 that may be made of the Copernicus information or data it contains. Data and text CC BY 4.0.</p>
-<p>Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+<p>I build the Taza property map and share the data I use to study Dubai.
 <a href="https://taza.ae/">Open the map</a> · <a href="https://github.com/taza-ae/dubai-climate">Data on GitHub</a></p>
 </footer>
 </main>
