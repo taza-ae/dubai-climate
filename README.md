@@ -207,12 +207,12 @@ endorsed this work.
 
 ## More open data from Taza
 
+- [Dubai cooling costs](https://github.com/taza-ae/dubai-cooling-costs): what the heat adds to a home's electricity
+  bill, month by month, as an open model, with a calculator
 - [Dubai air](https://github.com/taza-ae/dubai-air): dust, haze and fine particles by month and by day, from five
   open sources
 - [Dubai sunlight](https://github.com/taza-ae/dubai-sunlight): hours and strength of sun on each side of a home,
   month by month
-- [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
-  sewerage fees, Salik and parking as data, with Python and JavaScript libraries
 - [Dubai from space](https://github.com/taza-ae/dubai-from-space): green and built-up area of the city by year,
   from satellite data
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-climate&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
