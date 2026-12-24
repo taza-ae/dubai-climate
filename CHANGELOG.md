@@ -1,6 +1,16 @@
 # Changelog
 
-The monthly update adds one month to the tables; those commits are not listed here.
+The monthly update adds one month to the tables and makes a release of it; its entry here says which month.
+
+## v1.0.5
+
+No change to the data.
+
+- A new month is now a release of its own, made by the monthly job right after it rebuilds the tables, so Hugging Face,
+  Kaggle and the archive on Zenodo get it within a day. The same job asks for the interactive page to be rebuilt.
+- Card: the sea temperature stands on the rows of every point, not of the coast only.
+- The starter notebook reads the tables of the release it came with.
+- Checks of the links and of the release number on every push.
 
 ## v1.0.4
 

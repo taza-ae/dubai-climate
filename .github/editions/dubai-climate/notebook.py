@@ -21,7 +21,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-RELEASE = "https://raw.githubusercontent.com/taza-ae/dubai-climate/main/"
+RELEASE = "https://raw.githubusercontent.com/taza-ae/dubai-climate/v1.0.5/"
 LOCAL = os.environ.get("DUBAI_CLIMATE_DIR", "")
 
 

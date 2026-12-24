@@ -156,7 +156,7 @@ days and the sea, for four parts of the city, by day, month and year, with the s
   year         = {2026},
   howpublished = {\url{https://github.com/taza-ae/dubai-climate}},
   doi          = {10.5281/zenodo.25318298},
-  note         = {Version 1.0.4. Contains modified Copernicus Climate Change Service information 2026}
+  note         = {Version 1.0.5. Contains modified Copernicus Climate Change Service information 2026}
 }
 ```
 
