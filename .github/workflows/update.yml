@@ -1,5 +1,8 @@
 # Monthly update: re-reads the latest ERA5 months from Open-Meteo's open copy on AWS and rebuilds the tables.
-# Pictures in img/ and figures/ are redrawn by hand once a year (fonts differ on the runner).
+# Once a year, when a full year is in, a person redraws the pictures in img/ and figures/ (fonts differ on the runner) and
+# rewrites the figures in README.md and FACTS.md. Every one of them names its years, so none is wrong until then. The job
+# opens an issue as a reminder.
+# A new month is also a small release: the editions on Hugging Face and Kaggle and the archive on Zenodo follow releases.
 # The hourly cache is kept between runs with actions/cache; without it the first run reads everything (about 20 min).
 name: Monthly update
 
@@ -10,6 +13,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  issues: write
 
 concurrency:
   group: update
@@ -48,13 +53,38 @@ jobs:
           python scripts/build.py --cache cache --out data
           pytest -q tests
       - name: Commit if anything changed
+        id: commit
         run: |
           if [ -n "$(git status --porcelain data docs)" ]; then
+            through='import json, sys; print(json.load(sys.stdin)["through_month"])'
+            month=$(python -c "$through" < data/meta.json)
+            if [ "$month" != "$(git show HEAD:data/meta.json | python -c "$through")" ]; then
+              python scripts/release.py --prepare "$month" "ERA5 through {month}"
+            fi
             git config user.name "Taza"
             git config user.email "info@taza.ae"
-            git add data docs
-            git commit -m "Monthly update: ERA5 through $(python -c 'import json;print(json.load(open("data/meta.json"))["through_month"])')"
+            git add data docs CITATION.cff CHANGELOG.md README.md .github/editions
+            git commit -m "Monthly update: ERA5 through $month"
             git push
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
           else
             echo "Nothing new."
+          fi
+      - name: Release the new month
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/release.py --publish
+      - name: Rebuild the page          # a push made by a workflow does not start a Pages build
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Remind a person when a full year is in
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          year=$(python -c 'import json; print(json.load(open("data/meta.json"))["last_complete_year"])')
+          title="Full year $year is in: redraw the pictures, rewrite README.md and FACTS.md"
+          if ! grep -q -- "-$year" FACTS.md && [ -z "$(gh issue list --state all --search "$title in:title" --json number --jq '.[].number')" ]; then
+            gh issue create --title "$title" --body "The tables now hold all of $year. Run scripts/figures.py, then update the ten-year averages and the trends in the texts."
           fi
