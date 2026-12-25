@@ -38,4 +38,4 @@ on the low side. Trends before 1979 are less reliable. Comfort assumes shade.
 ## About Taza
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city
-(https://taza.ae). More open data: https://github.com/taza-ae
+(https://taza.ae). More open data: https://taza.ae/open-data/ and https://github.com/taza-ae
