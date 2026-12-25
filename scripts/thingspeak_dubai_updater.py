@@ -26,6 +26,8 @@ import io
 import json
 import os
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from typing import Dict, Optional
@@ -35,14 +37,31 @@ DEFAULT_AIR_URL = "https://raw.githubusercontent.com/taza-ae/dubai-air/main/data
 THINGSPEAK_UPDATE_URL = "https://api.thingspeak.com/update.json"
 
 
-def _read_text(source: str, timeout: int = 20) -> str:
+def _read_text(source: str, timeout: int = 20, retries: int = 4) -> str:
     if source.startswith(("http://", "https://")):
-        req = urllib.request.Request(
-            source,
-            headers={"User-Agent": "taza-thingspeak-updater/1.0 (+https://taza.ae/open-data/)"},
-        )
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return resp.read().decode("utf-8")
+        last_err: Optional[Exception] = None
+        for attempt in range(retries):
+            req = urllib.request.Request(
+                source,
+                headers={"User-Agent": "taza-thingspeak-updater/1.0 (+https://taza.ae/open-data/)"},
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as resp:
+                    return resp.read().decode("utf-8")
+            except urllib.error.HTTPError as exc:
+                last_err = exc
+                if exc.code >= 500 and attempt + 1 < retries:
+                    time.sleep(2 ** attempt)
+                    continue
+                raise
+            except urllib.error.URLError as exc:
+                last_err = exc
+                if attempt + 1 < retries:
+                    time.sleep(2 ** attempt)
+                    continue
+                raise
+        if last_err is not None:
+            raise last_err
     with open(source, "r", encoding="utf-8") as fh:
         return fh.read()
 
