@@ -104,4 +104,8 @@ To cite: Taza, "Dubai climate at home: balcony evenings, hot nights, humidity, c
 
 بيانات مفتوحة عن مناخ دبي كما يُعاش في البيت، شهرًا بشهر منذ عام 1940: أمسيات تصلح للجلوس على الشرفة، وليالٍ لا تنخفض فيها الحرارة عن 30 درجة مئوية، والرطوبة، ودرجات أيام التبريد، وحرارة البحر. على ساحل دبي ارتفع عدد الليالي التي تبقى فيها الحرارة عند 30 درجة أو أكثر من 39 ليلة في السنة في الثمانينيات إلى 89 ليلة في السنوات 2016-2025، وتراجعت ساعات المساء المريحة من 1042 إلى 930 ساعة في السنة. *(ترجمة آلية لم يراجعها بعد متحدث أصلي باللغة العربية.)*
 
-Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/)**
