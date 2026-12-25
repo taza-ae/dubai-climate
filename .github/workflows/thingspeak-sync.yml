@@ -1,0 +1,32 @@
+name: ThingSpeak Open Data Sync
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "15 6 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync latest Dubai coastal climate and PM2.5 reading to ThingSpeak
+        env:
+          THINGSPEAK_WRITE_API_KEY: ${{ secrets.THINGSPEAK_WRITE_API_KEY }}
+        run: |
+          if [ -z "$THINGSPEAK_WRITE_API_KEY" ]; then
+            echo "Notice: secrets.THINGSPEAK_WRITE_API_KEY is not configured yet. Running --dry-run check."
+            python3 scripts/thingspeak_dubai_updater.py --climate-csv data/monthly.csv --dry-run
+            exit 0
+          fi
+          python3 scripts/thingspeak_dubai_updater.py --climate-csv data/monthly.csv --api-key "$THINGSPEAK_WRITE_API_KEY"
