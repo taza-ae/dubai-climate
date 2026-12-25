@@ -1,0 +1,60 @@
+"@context":
+  - "https://w3id.org/kim/amb/context.jsonld"
+  - "@language": "en"
+type:
+  - "LearningResource"
+  - "Dataset"
+id: "https://taza.ae/research/dubai-hot-nights/"
+name: "Dubai Climate & Nighttime Heat (1940–2025): Copernicus ERA5 Open Dataset & Notebooks"
+description: >-
+  Open educational climate dataset covering 85 years of monthly and annual thermal-comfort
+  metrics for Dubai derived from Copernicus ERA5 hourly reanalysis (1940–2025): nights
+  at or above 30 °C, UTCI comfortable balcony evening hours, humidity, cooling degree days
+  (CDD18), and sea-surface temperature, accompanied by reproducible scripts and notebooks.
+inLanguage:
+  - "en"
+keywords:
+  - "Climatology"
+  - "Copernicus ERA5"
+  - "Urban Heat"
+  - "Thermal Comfort"
+  - "UTCI"
+  - "Cooling Degree Days"
+  - "Dubai"
+  - "Open Data"
+about:
+  - id: "https://w3id.org/kim/hochschulfaechersystematik/n066"
+    prefLabel:
+      en: "Geography"
+      de: "Geographie"
+  - id: "https://w3id.org/kim/hochschulfaechersystematik/n110"
+    prefLabel:
+      en: "Meteorology"
+      de: "Meteorologie"
+learningResourceType:
+  - id: "https://w3id.org/kim/hcrt/data"
+    prefLabel:
+      en: "Data"
+      de: "Daten"
+  - id: "https://w3id.org/kim/hcrt/case_study"
+    prefLabel:
+      en: "Case Study"
+      de: "Fallstudie"
+creator:
+  - type: "Organization"
+    name: "Taza"
+    id: "https://taza.ae/"
+publisher:
+  - type: "Organization"
+    name: "Taza Open Data"
+    id: "https://taza.ae/open-data/"
+license:
+  id: "https://creativecommons.org/licenses/by/4.0/"
+isAccessibleForFree: true
+creativeWorkStatus: "Published"
+datePublished: "2026-12-24"
+image: "https://raw.githubusercontent.com/taza-ae/dubai-climate/main/img/hot-nights.png"
+sameAs:
+  - "https://github.com/taza-ae/dubai-climate"
+  - "https://taza-ae.github.io/dubai-climate/"
+  - "https://doi.org/10.5281/zenodo.25318298"
